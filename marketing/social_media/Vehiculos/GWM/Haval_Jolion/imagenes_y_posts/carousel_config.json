@@ -1,0 +1,573 @@
+{
+  "title": "GWM HAVAL JOLION (CLASSIC & PREMIUM) — MAGAZINE PRO v2.1",
+  "file_prefix": "Haval_Jolion_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "gwm",
+  "brand_name": "GWM • HAVAL",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "dock_type": "cover_hero",
+      "badge": "01 / 13 • SUV COMPACTO",
+      "kicker": "ANÁLISIS OBJETIVO • MOTOR 1.5L TURBO POR CADENA",
+      "title_html": "JOLION: <span class=\"cyan\">CLASSIC</span> VS <span class=\"amber\">PREMIUM</span>",
+      "image_path": "assets/jolion_01_avila_grey.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 260,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "JOLION",
+        "font_size": 215,
+        "y": 460,
+        "grad_color": "#FF9E2C",
+        "mask_path": "M 135,790 L 185,500 L 380,410 L 720,410 L 895,500 L 945,790 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "6 AÑOS O 150.000 KM",
+        "sub": "Garantía Oficial GWM Venezuela",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "CLASSIC • 6MT / 7DCT",
+        "price": "US$ 29.000",
+        "price_sub": "6MT • $33.900 7DCT",
+        "specs_html": "<strong>141 HP / 210 Nm</strong> • Pantalla 10.25\"<br>4 Discos • EPB + AutoHold • 2 Airbags"
+      },
+      "card_right": {
+        "tag": "PREMIUM • 7DCT AUTOMÁTICA",
+        "price": "US$ 34.900",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>Solo +$1.000 vs Classic DCT:</strong> 6 Airbags<br>Cámara 360° • Full LED • Cuero • Clúster 7\""
+      },
+      "strip_left": "<strong>3 VERSIONES:</strong> 6MT ($29K) • Classic DCT ($33.9K) • Premium ($34.9K)",
+      "strip_right": "<strong>2.700 MM EJES</strong> • 4 DISCOS",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "dock_type": "spec_grid",
+      "badge": "02 / 13 • FICHA MECÁNICA",
+      "kicker": "BLOQUE GW4G15K 1.5L TURBO EN LAS 3 VERSIONES",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">JOLION</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/jolion_02_spec_rear.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 220,
+      "bot_blend_start": 1220,
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L TURBO",
+          "sub": "GW4G15K • Cadena metálica"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "141 HP",
+          "val_color": "amber",
+          "sub": "@ 5.600 – 6.000 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "6MT / 7DCT",
+          "val_color": "cyan",
+          "sub": "Manual 6 vel. o Doble Embrague 7 vel."
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "210 Nm",
+          "sub": "@ 2.000 – 4.500 rpm"
+        },
+        {
+          "icon": "consumption",
+          "accent": "cyan",
+          "label": "CONSUMO MIXTO",
+          "value": "12,9 KM/L",
+          "sub": "7DCT • 12,6 km/L en 6MT"
+        },
+        {
+          "icon": "fuel",
+          "accent": "amber",
+          "label": "TANQUE",
+          "value": "48 LITROS",
+          "sub": "Tracción delantera 2WD"
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "label": "FRENOS",
+          "value": "4 DISCOS",
+          "val_color": "cyan",
+          "sub": "EPB + AutoHold de serie"
+        },
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "label": "NEUMÁTICOS",
+          "value": "215/60 R17",
+          "val_color": "amber",
+          "sub": "Aleación 17\" • Perfil alto"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 / 13 • DIMENSIONES",
+      "kicker": "PLATAFORMA L.E.M.O.N. • ESPACIO TRASERO REFERENTE",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 210,
+      "bot_blend_start": 1080,
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/haval-jolion-ayers-grey-gwm-venezuela.webp",
+        "auto_cutout": "none",
+        "length": "4.477 mm",
+        "width": "1.874 mm",
+        "height": "1.626 mm",
+        "wheelbase": "2.700 mm",
+        "clearance": "163 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "430 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "PESO 7DCT",
+          "value": "1.255 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "48 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER DIFERENCIAS DE CARROCERÍA ➔"
+    },
+    {
+      "dock_type": "dual_compare_big",
+      "badge": "04 / 13 • CARROCERÍA EXTERIOR",
+      "kicker": "CÓMO DISTINGUIR CLASSIC 6MT VS PREMIUM EN CARRETERA",
+      "title_html": "EXTERIOR <span class=\"cyan\">CLASSIC</span> VS <span class=\"amber\">PREMIUM</span>",
+      "image_path": "assets/jolion_body_compare.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 240,
+      "bot_blend_start": 940,
+      "callouts": [
+        {
+          "target_x": 285,
+          "target_y": 546,
+          "ring_r": 30,
+          "label_x": 54,
+          "label_y": 268,
+          "anchor_x": 210,
+          "anchor_y": 338,
+          "accent": "cyan",
+          "title": "CLASSIC 6MT • TECHO LIMPIO",
+          "sub": "Sin rieles • Halógenos + 3 branquias"
+        },
+        {
+          "target_x": 798,
+          "target_y": 542,
+          "ring_r": 32,
+          "label_x": 576,
+          "label_y": 268,
+          "anchor_x": 755,
+          "anchor_y": 338,
+          "accent": "amber",
+          "title": "PREMIUM • RIELES + FULL LED",
+          "sub": "Barras plateadas • Colmillo DRL LED"
+        }
+      ],
+      "col_left_data": {
+        "title": "CLASSIC",
+        "sub": "6MT $29K • DCT $33.9K",
+        "items": [
+          "Techo limpio <strong>sin barras longitudinales</strong>.",
+          "Defensa delantera con <strong>3 branquias negras</strong>.",
+          "Óptica principal <strong>halógena con proyector</strong> + DRL.",
+          "Parrilla negra vertical y <strong>espejos eléctricos</strong>."
+        ]
+      },
+      "col_right_data": {
+        "title": "PREMIUM (7DCT)",
+        "sub": "US$ 34.900",
+        "items": [
+          "Incorpora <strong>rieles de techo plateados</strong> de serie.",
+          "Firma diurna <strong>LED boomerang vertical</strong> en defensa.",
+          "Faros <strong>Full LED automáticos</strong> + sensor de lluvia.",
+          "Espejos <strong>abatibles eléctricos</strong> + cámara 360°."
+        ]
+      },
+      "cta": "VER ZAGA Y ESPACIO TRASERO ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "05 / 13 • ZAGA Y ESPACIO",
+      "kicker": "HABITABILIDAD FAMILIAR Y DETALLE TRASERO",
+      "title_html": "<span class=\"cyan\">2.700 MM</span> DE ESPACIO REAL",
+      "image_path": "assets/faros-traseros-haval-jolion.webp",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "2ª FILA AMPLIA",
+          "desc_html": "Con <strong>2.700 mm entre ejes</strong> ofrece espacio superior para piernas de 3 adultos."
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "MALETERO DE 430 L",
+          "desc_html": "Apertura manual, iluminación interior y respaldos abatibles para carga larga."
+        },
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "ÓPTICA TRASERA LED",
+          "desc_html": "Pilotos traseros en <strong>forma de L</strong> y luces antiniebla traseras de serie."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "CONFORT TRASERO",
+          "desc_html": "<strong>Salidas de A/C</strong> y puertos USB traseros de serie; apoyabrazos en Premium."
+        }
+      ],
+      "cta": "COMPARAR CAJAS 6MT VS 7DCT ➔"
+    },
+    {
+      "dock_type": "dual_compare_big",
+      "badge": "06 / 13 • TRANSMISIONES",
+      "kicker": "DOS EXPERIENCIAS DE CONDUCCIÓN CON EL MISMO 1.5T",
+      "title_html": "MANUAL <span class=\"cyan\">6MT</span> VS <span class=\"amber\">7DCT</span>",
+      "image_path": "assets/jolion_6mt_shifter.jpg",
+      "full_bleed": true,
+      "paste_y": 205,
+      "paste_h": 670,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "col_left_data": {
+        "title": "MANUAL 6MT",
+        "sub": "US$ 29.000",
+        "items": [
+          "Transmisión <strong>manual de 6 velocidades</strong> con palanca tradicional.",
+          "<strong>Control directo</strong> en pendientes, adelantamientos y tráfico lento.",
+          "Consumo mixto oficial de <strong>12,6 km/L</strong> y peso de 1.345 kg.",
+          "Ahorro de hasta <strong>US$ 5.900</strong> frente a la tope de gama."
+        ]
+      },
+      "col_right_data": {
+        "title": "AUTOMÁTICA 7DCT",
+        "sub": "$33.9K / $34.9K",
+        "items": [
+          "<strong>Doble embrague de 7 velocidades</strong> con selector rotativo.",
+          "Suma <strong>levas de cambio al volante</strong> desde Classic 7DCT.",
+          "Consumo mixto de <strong>12,9 km/L</strong> y peso reducido a 1.255 kg.",
+          "Cambios ágiles en ruta; exige <strong>tacto suave</strong> en tráfico denso."
+        ]
+      },
+      "cta": "VER NEUMÁTICOS Y SUSPENSIÓN ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "07 / 13 • CHASIS Y RODAJE",
+      "kicker": "PERFIL ALTO DE 17 PULGADAS Y FRENADO DE 4 DISCOS",
+      "title_html": "NEUMÁTICOS Y <span class=\"cyan\">SUSPENSIÓN</span>",
+      "image_path": "assets/jolion_wheel_macro.jpg",
+      "full_bleed": true,
+      "paste_y": 235,
+      "paste_h": 600,
+      "top_blend_h": 240,
+      "bot_blend_start": 880,
+      "callouts": [
+        {
+          "target_x": 355,
+          "target_y": 648,
+          "ring_r": 44,
+          "label_x": 64,
+          "label_y": 265,
+          "anchor_x": 225,
+          "anchor_y": 335,
+          "accent": "cyan",
+          "title": "4 DISCOS + EPB",
+          "sub": "AutoHold + MacPherson Del."
+        },
+        {
+          "target_x": 585,
+          "target_y": 495,
+          "ring_r": 58,
+          "label_x": 618,
+          "label_y": 265,
+          "anchor_x": 760,
+          "anchor_y": 335,
+          "accent": "amber",
+          "title": "ALEACIÓN 17\" BITONO",
+          "sub": "Neumáticos 215/60 R17 + TPMS"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "title": "PERFIL 215/60 R17",
+          "desc_html": "Gran perfil lateral para <strong>absorber baches</strong> con rines de aleación 17\" y <strong>TPMS</strong>."
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "title": "4 DISCOS + AUTOHOLD",
+          "desc_html": "Frenos de disco en las 4 ruedas con <strong>freno eléctrico EPB</strong> de serie en las 3 versiones."
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "CHASIS Y PROTECCIÓN",
+          "desc_html": "Delantera <strong>MacPherson</strong>, trasera barra de torsión y <strong>protector de cárter</strong> de serie."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "DESPEJE Y REPUESTO",
+          "desc_html": "<strong>163 mm</strong> de despeje asfáltico y neumático de repuesto temporal <strong>T135/90 R17</strong>."
+        }
+      ],
+      "cta": "VER SEGURIDAD Y AIRBAGS ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "08 / 13 • SEGURIDAD",
+      "kicker": "ASISTENCIAS ELECTRÓNICAS COMPLETAS Y BRECHA EN AIRBAGS",
+      "title_html": "SEGURIDAD: <span class=\"cyan\">2</span> VS <span class=\"amber\">6 AIRBAGS</span>",
+      "image_path": "assets/faros-haval-jolion.webp",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "CLASSIC: 2 AIRBAGS",
+          "desc_html": "Equipa <strong>2 airbags frontales</strong> y anclajes ISOFIX; punto clave frente a la Premium."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "PREMIUM: 6 AIRBAGS",
+          "desc_html": "Suma airbags <strong>laterales y de cortina</strong> completos por solo +US$ 1.000 vs Classic DCT."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "ESC + ANTIVUELCO",
+          "desc_html": "Control de estabilidad <strong>ESC, TCS, RMI</strong>, arranque <strong>HHC</strong> y descenso <strong>HDC</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "amber",
+          "title": "CÁMARA 360° HD",
+          "desc_html": "Sensores y cámara de reversa en Classic; <strong>visión panorámica 360°</strong> en Premium."
+        }
+      ],
+      "cta": "ENTRAR A LA CABINA 10.25\" ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "09 / 13 • CONECTIVIDAD",
+      "kicker": "TECNOLOGÍA INTEGRADA DESDE LA VERSIÓN CLASSIC",
+      "title_html": "PANTALLA <span class=\"cyan\">10.25\"</span> DE SERIE",
+      "image_path": "assets/gwm_mx/graphic-component-screen-09-1176x1176.webp",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "APPLE CARPLAY & AUTO",
+          "desc_html": "Pantalla táctil de <strong>10.25 pulgadas</strong> con Bluetooth y comandos de voz de serie."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "LLAVE INTELIGENTE",
+          "desc_html": "Entrada sin llave y <strong>botón de encendido</strong> incluidos en las 3 versiones."
+        },
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "DIRECCIÓN EPS + CRUCERO",
+          "desc_html": "Dirección asistida eléctrica ligera y <strong>control de crucero</strong> desde la Classic."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "MODOS DE MANEJO",
+          "desc_html": "Selector de modos (<strong>Estándar, Eco, Sport y Nieve</strong>) en versiones automáticas 7DCT."
+        }
+      ],
+      "cta": "COMPARAR CABINA CLASSIC VS PREMIUM ➔"
+    },
+    {
+      "dock_type": "dual_compare_big",
+      "badge": "10 / 13 • CABINA Y CONFORT",
+      "kicker": "POR SOLO +$1.000 SOBRE CLASSIC 7DCT CAMBIA TODA LA EXPERIENCIA",
+      "title_html": "CABINA <span class=\"cyan\">CLASSIC</span> VS <span class=\"amber\">PREMIUM</span>",
+      "image_path": "assets/gwm_mx/Graphic_component_Screen-11_972x972.webp",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "CLASSIC",
+        "sub": "$29K / $33.9K",
+        "items": [
+          "Clúster de instrumentos con pantalla de <strong>3.5\"</strong>.",
+          "Tapicería en <strong>tela</strong> y asiento conductor manual (6 vías).",
+          "Aire acondicionado <strong>manual</strong> y volante en poliuretano.",
+          "Sistema de audio con <strong>4 parlantes</strong> y cámara de reversa."
+        ]
+      },
+      "col_right_data": {
+        "title": "PREMIUM",
+        "sub": "US$ 34.900",
+        "items": [
+          "Clúster <strong>100% digital LCD de 7\"</strong> con brillo ajustable.",
+          "Tapicería en <strong>cuero</strong> y conductor <strong>eléctrico (6 vías)</strong>.",
+          "Clima <strong>automático bizona</strong> + volante forrado en cuero.",
+          "<strong>6 parlantes</strong>, apoyabrazos trasero y <strong>cámara 360°</strong>."
+        ]
+      },
+      "cta": "VER PRECIO, GARANTÍA Y RIVALES ➔"
+    },
+    {
+      "dock_type": "price_warranty_rivals",
+      "badge": "11 / 13 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 220,
+      "bot_blend_start": 1060,
+      "bg_opacity": 0.90,
+      "price_box": {
+        "tag": "PRECIO DESDE • VENEZUELA",
+        "price": "US$ 29.000",
+        "note_html": "<strong>Classic 6MT:</strong> $29.000 • <strong>Classic DCT:</strong> $33.900<br><strong>Premium 7DCT:</strong> $34.900 (ref. oficial VE)"
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "6 AÑOS O",
+        "line2": "150.000 KM",
+        "sub_html": "Respaldo directo en red oficial de concesionarios <strong>GWM Venezuela</strong>."
+      },
+      "hero_cutout": "assets/haval_jolion_blue_front_right_cutout.png",
+      "hero_label": "GWM HAVAL JOLION 1.5T",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHANGAN",
+          "name": "CS35 PLUS",
+          "image": "../../../../assets_rivales/changan_cs35_plus_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHANGAN",
+          "name": "CS35 MAX",
+          "image": "../../../../assets_rivales/changan_cs35_max_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "dock_type": "verdict_clean",
+      "badge": "12 / 13 • BALANCE OBJETIVO",
+      "kicker": "LO MEJOR Y LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LA PENA LA <span class=\"amber\">JOLION</span>?",
+      "image_path": "assets/haval-jolion-mar-gris.webp",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 940,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>1.5L Turbo por cadena</strong> + garantía líder de <strong>6 años / 150K km</strong>.",
+          "Gran espacio trasero (<strong>2.700 mm</strong>) y perfil cómodo <strong>215/60 R17</strong>.",
+          "<strong>4 discos, EPB, AutoHold y pantalla 10.25\"</strong> desde la versión base.",
+          "La <strong>Premium (+$1.000 vs Classic DCT)</strong> es compra maestra."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "Versiones <strong>Classic</strong> limitadas a solo <strong>2 airbags frontales</strong>.",
+          "Despeje de <strong>163 mm</strong>: SUV asfáltica, no todoterreno.",
+          "Caja <strong>7DCT</strong> requiere tacto suave en tráfico urbano lento.",
+          "Sin techo panorámico ni rueda de repuesto tamaño completo."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "dock_type": "cta_closing",
+      "badge": "13 / 13 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "GWM <span class=\"amber\">HAVAL JOLION</span>",
+      "image_path": "assets/banner-haval-jolion.webp",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "mega_question_html": "¿CUÁL <span class=\"amber\">ELEGIRÍAS?</span>",
+      "prompt_html": "Entre ahorrar con la <strong>Classic 6MT ($29.000)</strong> o ir por la <strong>Premium 7DCT ($34.900)</strong> con 6 airbags y cámara 360°: ¿cuál pondrías en tu garaje?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

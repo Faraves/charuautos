@@ -1,0 +1,496 @@
+{
+  "title": "HONDA NEW CITY (LX & EXL) — MAGAZINE PRO v2.1",
+  "file_prefix": "Honda_City_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "honda",
+  "brand_name": "HONDA",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "dock_type": "cover_hero",
+      "badge": "01 / 11 • SEDÁN COMPACTO",
+      "kicker": "ANÁLISIS OBJETIVO • FICHA OFICIAL HONDA VENEZUELA",
+      "title_html": "HONDA <span class=\"amber\">NEW CITY</span>: <span class=\"cyan\">LX</span> VS <span class=\"amber\">EXL</span>",
+      "image_path": "assets/honda_city_01_avila_1797172282645.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 260,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "NEW CITY",
+        "font_size": 205,
+        "y": 460,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 185,780 L 245,515 L 405,435 L 675,435 L 835,515 L 895,780 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "3 AÑOS O 100.000 KM",
+        "sub": "+ Honda Care 2 años / 40.000 km",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "CITY LX • VERSIÓN DE ENTRADA",
+        "price": "1.5L CVT",
+        "price_sub": "SEGÚN LOTE",
+        "specs_html": "<strong>119 HP • 6 Airbags</strong> • Pantalla 8\" CarPlay<br>Smart Entry • Rines 15\" • Tela"
+      },
+      "card_right": {
+        "tag": "CITY EXL • TOPE DE GAMA",
+        "price": "US$ 32.700",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>LaneWatch • Cuero</strong> • Clúster 7\" TFT<br>Levas al volante • 8 Altavoces • Rines 16\""
+      },
+      "strip_left": "<strong>5 COLORES:</strong> Blanco Perlado, Plata, Gris, Azul Cósmico, Blanco Tafeta",
+      "strip_right": "<strong>519 L MALETERO</strong> • 6 AIRBAGS",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "dock_type": "spec_grid",
+      "badge": "02 / 11 • FICHA MECÁNICA",
+      "kicker": "CORAZÓN 1.5L ASPIRADO Y EFICIENCIA COMPROBADA",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">NEW CITY</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/honda_city_02_rear_ccs_1797172282956.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [0.52, 0.65],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L i-VTEC",
+          "sub": "DOHC • 4 Cilindros Aspirado"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "119 HP",
+          "val_color": "amber",
+          "sub": "@ 6.600 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "CVT 7 VEL.",
+          "val_color": "cyan",
+          "sub": "Con levas al volante en EXL"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "145 Nm",
+          "sub": "@ 4.300 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "44 LITROS",
+          "sub": "Enfoque urbano eficiente"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "519 LITROS",
+          "val_color": "amber",
+          "sub": "Referencia en su segmento"
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "label": "TRACCIÓN Y RINES",
+          "value": "DELANTERA",
+          "sub": "Aluminio 15\" (LX) / 16\" (EXL)"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "De serie en ambas versiones"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 / 11 • DIMENSIONES",
+      "kicker": "PROPORCIONES DE SEDÁN AMPLIO Y BAÚL RÉCORD",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 210,
+      "bot_blend_start": 1080,
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "side_image": "assets/honda_city_ortho_side_1797172287766.jpg",
+        "front_image": "assets/honda_city_ortho_front_1797172290937.jpg",
+        "rear_image": "assets/honda_city_ortho_rear_1797172289435.jpg",
+        "auto_cutout": "white",
+        "cutout_tol": 38,
+        "length": "4.574 mm",
+        "wheelbase": "2.600 mm",
+        "height": "1.477 mm",
+        "width": "1.748 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "519 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "PESO EXL",
+          "value": "1.143 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "44 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER DISEÑO EXTERIOR E ILUMINACIÓN ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "04 / 11 • DISEÑO EXTERIOR",
+      "kicker": "SILUETA ESTILIZADA CON FIRMA LUMINOSA MODERNA",
+      "title_html": "ÓPTICA <span class=\"cyan\">LED</span> Y <span class=\"amber\">SMART ENTRY</span>",
+      "image_path": "assets/honda_city_04_coast_1797172321652.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "overlap_text": {
+        "text": "ESTILO",
+        "font_size": 195,
+        "y": 425,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 210,760 L 260,515 L 415,425 L 675,425 L 820,515 L 870,760 Z"
+      },
+      "cards": [
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "ILUMINACIÓN LED",
+          "desc_html": "Luces diurnas <strong>LED DRL</strong>, ópticas traseras LED y encendido crepuscular automático."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "LLAVE SMART ENTRY",
+          "desc_html": "Desbloqueo por proximidad con <strong>apertura remota</strong> de ventanas y maletero."
+        },
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "ESPEJOS ELÉCTRICOS",
+          "desc_html": "Intermitentes LED y plegado eléctrico de serie (<strong>automático en EXL</strong>)."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "DETALLES EXL",
+          "desc_html": "Suma <strong>faros antiniebla</strong>, antena tipo tiburón y 5 colores oficiales."
+        }
+      ],
+      "cta": "VER CHASIS Y NEUMÁTICOS ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "05 / 11 • CHASIS Y RODAJE",
+      "kicker": "AGILIDAD URBANA Y CONFIGURACIÓN DE SUSPENSIÓN",
+      "title_html": "NEUMÁTICOS Y <span class=\"cyan\">SUSPENSIÓN</span>",
+      "image_path": "assets/honda_city_05_wheels_avila_1797172317718.jpg",
+      "full_bleed": true,
+      "paste_y": 185,
+      "paste_h": 760,
+      "crop_centering": [0.5, 0.72],
+      "top_blend_h": 240,
+      "bot_blend_start": 925,
+      "callouts": [
+        {
+          "target_x": 262,
+          "target_y": 644,
+          "ring_r": 46,
+          "label_x": 54,
+          "label_y": 272,
+          "anchor_x": 195,
+          "anchor_y": 344,
+          "accent": "cyan",
+          "title": "EJE TRASERO",
+          "sub": "Barra de torsión • R15 (LX)"
+        },
+        {
+          "target_x": 616,
+          "target_y": 720,
+          "ring_r": 58,
+          "label_x": 595,
+          "label_y": 272,
+          "anchor_x": 745,
+          "anchor_y": 344,
+          "accent": "amber",
+          "title": "RIN 16\" BITONO (EXL)",
+          "sub": "185/55 R16 • MacPherson Del."
+        }
+      ],
+      "cards": [
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "title": "RINES 15\" VS 16\"",
+          "desc_html": "Aluminio <strong>185/60 R15</strong> en LX y <strong>185/55 R16</strong> bitono en la EXL."
+        },
+        {
+          "icon": "suspension",
+          "accent": "amber",
+          "title": "SUSPENSIÓN PROBADA",
+          "desc_html": "Delantera independiente <strong>MacPherson</strong> y trasera de barra de torsión."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "PERFIL EN BACHES",
+          "desc_html": "El perfil <strong>55 en R16 (EXL)</strong> exige precaución en calles con baches profundos."
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "title": "REPUESTO Y PRESIÓN",
+          "desc_html": "Rueda temporal <strong>T135/80 D15</strong> y alerta de presión de neumáticos de serie."
+        }
+      ],
+      "cta": "VER SEGURIDAD Y LANEWATCH ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "06 / 11 • SEGURIDAD",
+      "kicker": "PROTECCIÓN INTEGRAL DESDE LA VERSIÓN DE ENTRADA",
+      "title_html": "<span class=\"amber\">6 AIRBAGS</span> Y <span class=\"cyan\">LANEWATCH</span>",
+      "image_path": "assets/honda_city_06_lanewatch_1797172317274.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 AIRBAGS DE SERIE",
+          "desc_html": "Frontales, laterales y de cortina desde la versión <strong>LX</strong> + anclajes <strong>ISOFIX</strong>."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ESTRUCTURA ACE",
+          "desc_html": "Carrocería de deformación progresiva junto a <strong>ABS, EBD y asistente EBA</strong>."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "CONTROL VSA + HSA",
+          "desc_html": "Estabilidad, tracción, arranque en pendientes y señal de frenado <strong>ESS</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "amber",
+          "title": "HONDA LANEWATCH",
+          "desc_html": "Cámara de <strong>punto ciego lateral</strong>, sensores traseros y crucero en <strong>EXL</strong>."
+        }
+      ],
+      "cta": "EXPLORAR CABINA Y PANTALLAS ➔"
+    },
+    {
+      "dock_type": "feature_cards",
+      "badge": "07 / 11 • CABINA Y CONFORT",
+      "kicker": "ERGONOMÍA JAPONESA CON CONECTIVIDAD COMPLETA",
+      "title_html": "CABINA <span class=\"amber\">EXL</span> Y <span class=\"cyan\">TECNOLOGÍA</span>",
+      "image_path": "assets/honda_city_07_cabin_exl_1797172319412.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "PANTALLA TÁCTIL 8\"",
+          "desc_html": "<strong>Apple CarPlay y Android Auto</strong> con control por voz y cámara de 3 ángulos."
+        },
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "ASIENTOS G-FRAME",
+          "desc_html": "Diseño anti-fatiga en tela (LX) o <strong>cuero (EXL)</strong> + respaldo trasero 60/40."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CLIMA DIGITAL EXL",
+          "desc_html": "Aire automático con <strong>salidas traseras</strong> y encendido por botón START/STOP."
+        },
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "CLÚSTER 7\" + 8 ALTAVOCES",
+          "desc_html": "Panel digital <strong>TFT 7\"</strong>, levas al volante y 8 parlantes de 20W en <strong>EXL</strong>."
+        }
+      ],
+      "cta": "COMPARAR VERSIONES LX VS EXL ➔"
+    },
+    {
+      "dock_type": "dual_compare_big",
+      "badge": "08 / 11 • DUELO DE VERSIONES",
+      "kicker": "DIFERENCIAS REALES DE EQUIPAMIENTO EN VENEZUELA",
+      "title_html": "CITY <span class=\"cyan\">LX</span> VS CITY <span class=\"amber\">EXL</span>",
+      "image_path": "assets/honda_city_10_verdict_sea_1797172319165.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "CITY LX",
+        "sub": "ENTRADA",
+        "items": [
+          "Rines aluminio <strong>15\" (185/60)</strong> de perfil más cómodo.",
+          "Tapicería en <strong>tela</strong>, A/C manual y <strong>4 altavoces</strong>.",
+          "Mantiene <strong>6 airbags</strong>, VSA, pantalla 8\" y Smart Entry.",
+          "Cámara trasera de <strong>3 ángulos</strong> sin sensores."
+        ]
+      },
+      "col_right_data": {
+        "title": "CITY EXL",
+        "sub": "US$ 32.700",
+        "items": [
+          "Rines <strong>16\"</strong>, neblineros y <strong>levas al volante</strong>.",
+          "Tapicería en <strong>cuero</strong>, clúster <strong>7\" TFT</strong> y <strong>8 altavoces</strong>.",
+          "A/C <strong>digital automático</strong> con salidas traseras.",
+          "Suma <strong>Honda LaneWatch</strong>, crucero y sensores."
+        ]
+      },
+      "cta": "VER PRECIO, GARANTÍA Y RIVALES ➔"
+    },
+    {
+      "dock_type": "price_warranty_rivals",
+      "badge": "09 / 11 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 220,
+      "bot_blend_start": 1060,
+      "bg_opacity": 0.90,
+      "price_box": {
+        "tag": "PRECIO EN VENEZUELA",
+        "price": "US$ 32.700",
+        "note_html": "Versión <strong>EXL</strong> referencial con impuestos.<br>Versión <strong>LX</strong> sujeta a lote oficial."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "3 AÑOS O",
+        "line2": "100.000 KM",
+        "sub_html": "Incluye <strong>Honda Care</strong>: 2 años o 40.000 km de mantenimiento."
+      },
+      "hero_cutout": "assets/honda_city_grey_front_right_cutout.png",
+      "hero_label": "HONDA NEW CITY EXL",
+      "auto_cutout": "none",
+      "cutout_tol": 38,
+      "rivals": [
+        {
+          "brand": "TOYOTA",
+          "name": "YARIS SEDÁN",
+          "image": "../../../../assets_rivales/toyota_yaris_sedan.jpg",
+          "auto_cutout": "white"
+        },
+        {
+          "brand": "CHERY",
+          "name": "ARRIZO 5 PRO",
+          "image": "../../../../assets_rivales/chery_arrizo_5_pro_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHANGAN",
+          "name": "ALSVIN PLUS",
+          "image": "../../../../assets_rivales/changan_alsvin_plus_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "dock_type": "verdict_clean",
+      "badge": "10 / 11 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 32.700</span>?",
+      "image_path": "assets/honda_city_08_arch_vzla_1797172316635.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "Motor <strong>1.5L i-VTEC</strong> confiable + respaldo <strong>Honda Care</strong>.",
+          "<strong>6 airbags</strong> y carrocería <strong>ACE</strong> de serie en toda la gama.",
+          "Maletero líder de <strong>519 litros</strong> con gran espacio trasero.",
+          "Cámara <strong>LaneWatch</strong> y clúster 7\" TFT en la versión EXL."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>119 HP</strong> con enfoque urbano tranquilo, no deportivo.",
+          "Tanque compacto de <strong>44 litros</strong> en viajes largos.",
+          "Neumáticos <strong>185/55 R16</strong> sensibles a baches + repuesto temporal.",
+          "No incluye paquete ADAS completo (<strong>Honda Sensing</strong>)."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "dock_type": "cta_closing",
+      "badge": "11 / 11 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "HONDA <span class=\"amber\">NEW CITY</span>",
+      "image_path": "assets/honda_city_11_cta_bridge_1797172346738.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿LO <span class=\"amber\">COMPRARÍAS?</span>",
+      "prompt_html": "Por <strong>US$ 32.700</strong> en Venezuela: ¿elegirías la confiabilidad del <strong>Honda City EXL</strong> o saltarías a una <strong>SUV china turbo</strong> por un precio similar?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}
