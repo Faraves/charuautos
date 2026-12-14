@@ -1,0 +1,536 @@
+{
+  "title": "HYUNDAI ELANTRA 2.0L A/T — MAGAZINE PRO v2.3",
+  "file_prefix": "Hyundai_Elantra_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "hyundai",
+  "brand_name": "HYUNDAI",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "cyan",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SEDÁN COMPACTO",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL HYUNDAI VENEZUELA",
+      "title_html": "HYUNDAI <span class=\"cyan\">ELANTRA</span> <span class=\"amber\">2.0L A/T</span>",
+      "image_path": "assets/elantra_hero_ccs.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "ELANTRA",
+        "font_size": 210,
+        "y": 465,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 165,805 L 250,535 L 430,455 L 690,455 L 850,535 L 915,805 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "3 AÑOS O 125.000 KM",
+        "sub": "Garantía oficial + financiamiento VE",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 39.111",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>US$ 39.110,68</strong> con IVA, placa y registro<br>Financiamiento 50% inicial hasta 24 meses"
+      },
+      "card_right": {
+        "tag": "EQUIPAMIENTO CLAVE",
+        "price": "10,25\" × 2",
+        "price_sub": "DOBLE PANTALLA",
+        "specs_html": "<strong>Motor 2.0L (156 HP)</strong> • Caja IVT 6 vel.<br>6 Airbags • Asientos calefaccionados"
+      },
+      "strip_left": "<strong>8 COLORES EN VE:</strong> Repuesto Full Size • TPMS de serie",
+      "strip_right": "<strong>156 HP • 4,71 M</strong> • 402 L",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "MOTOR 2.0L D-CVVT Y DISEÑO PARAMÉTRICO",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">ELANTRA</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/elantra_rear_34.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [0.5, 0.62],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "2.0L MPI",
+          "sub": "D-CVVT • 4 Cilindros"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "156 HP",
+          "val_color": "amber",
+          "sub": "@ 6.200 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "IVT 6 VEL.",
+          "val_color": "cyan",
+          "sub": "Automática suave"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "192 Nm",
+          "sub": "@ 4.500 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "47 LITROS",
+          "sub": "Autonomía equilibrada"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "402 LITROS",
+          "val_color": "amber",
+          "sub": "Con repuesto Full Size"
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "label": "TRACCIÓN Y RINES",
+          "value": "FWD • R17",
+          "sub": "225/45 R17 + 4 discos"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "ESC + HAC + TPMS"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "UNO DE LOS SEDANES COMPACTOS MÁS LARGOS DEL SEGMENTO",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/elantra_side_red_blueprint.png",
+        "auto_cutout": "none",
+        "length": "4.710 mm",
+        "width": "1.825 mm",
+        "height": "1.430 mm",
+        "wheelbase": "2.720 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "402 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "PESO VACÍO",
+          "value": "1.230 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "47 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "INYECCIÓN MULTIPUNTO MPI • MANTENIMIENTO SENCILLO",
+      "title_html": "MOTOR <span class=\"cyan\">2.0L MPI</span> Y CAJA <span class=\"amber\">IVT</span>",
+      "image_path": "assets/elantra_engine_clean.jpg",
+      "full_bleed": true,
+      "paste_y": 220,
+      "paste_h": 720,
+      "top_blend_h": 250,
+      "bot_blend_start": 880,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "156 HP Y 192 NM",
+          "desc_html": "Motor 2.0L atmosférico con <strong>inyección MPI</strong> tolerante al combustible local."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "TRANSMISIÓN IVT 6V",
+          "desc_html": "Variación inteligente con <strong>cadena metálica</strong> y cambios progresivos."
+        },
+        {
+          "icon": "weight",
+          "accent": "cyan",
+          "title": "SOLO 1.230 KG",
+          "desc_html": "Peso contenido que mejora la <strong>agilidad urbana</strong> y frena mejor."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "MECÁNICA SIN TURBO",
+          "desc_html": "Arquitectura sencilla de mantener con <strong>respaldo Hyundai VE</strong>."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "4 FRENOS DE DISCO • REPUESTO FULL SIZE DE SERIE",
+      "title_html": "NEUMÁTICOS Y <span class=\"cyan\">SUSPENSIÓN</span>",
+      "image_path": "assets/elantra_wheel_macro.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 385,
+          "target_y": 430,
+          "ring_r": 48,
+          "label_x": 620,
+          "label_y": 245,
+          "anchor_x": 620,
+          "anchor_y": 285,
+          "accent": "amber",
+          "title": "RIN 17\" (225/45 R17)",
+          "sub": "Perfil bajo • Repuesto Full Size incluido"
+        },
+        {
+          "target_x": 490,
+          "target_y": 575,
+          "ring_r": 36,
+          "label_x": 640,
+          "label_y": 395,
+          "anchor_x": 640,
+          "anchor_y": 425,
+          "accent": "cyan",
+          "title": "DISCOS EN 4 RUEDAS",
+          "sub": "ABS + EBD + monitor TPMS de serie"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "RINES 17\" + FULL SIZE",
+          "desc_html": "Neumáticos <strong>225/45 R17</strong> con ventaja clave: trae <strong>repuesto tamaño real</strong>."
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "CHASIS EQUILIBRADO",
+          "desc_html": "Delantera <strong>McPherson</strong> y trasera de barra torsional de bajo costo."
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "title": "4 DISCOS Y TPMS",
+          "desc_html": "Discos en las 4 ruedas y <strong>alerta de presión</strong> de neumáticos."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "PERFIL 45 EN BACHES",
+          "desc_html": "El flanco deportivo 45 exige atención en <strong>vías irregulares</strong>."
+        }
+      ],
+      "cta": "VER SEGURIDAD E ILUMINACIÓN ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "6 BOLSAS DE AIRE • ASISTENCIAS ELECTRÓNICAS DE SERIE",
+      "title_html": "<span class=\"cyan\">6 AIRBAGS</span> Y SENSORES <span class=\"amber\">PDW</span>",
+      "image_path": "assets/elantra_front_right.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "2 frontales, 2 laterales y <strong>2 de cortina</strong> cubriendo ambas filas."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ESC, HAC Y ABS+EBD",
+          "desc_html": "Control de estabilidad y <strong>asistente de arranque en pendientes</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "SENSORES DEL. Y TRASEROS",
+          "desc_html": "Cámara de reversa con guías dinámicas y <strong>sensores PDW</strong> adelante y atrás."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "FIRMA LED PARAMÉTRICA",
+          "desc_html": "Faros LED delanteros y <strong>barra trasera continua</strong> de alta visibilidad."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "COCKPIT ORIENTADO AL CONDUCTOR • DOBLE PANTALLA 10,25\"",
+      "title_html": "DOBLE PANTALLA <span class=\"cyan\">10,25\"</span>",
+      "image_path": "assets/elantra_cockpit.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "PANEL PANORÁMICO 20,5\"",
+          "desc_html": "Clúster digital <strong>10,25\"</strong> integrado a pantalla táctil de <strong>10,25\"</strong>."
+        },
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "CARPLAY Y ANDROID AUTO",
+          "desc_html": "Conectividad fluida, Bluetooth y <strong>comandos al volante</strong>."
+        },
+        {
+          "icon": "seat",
+          "accent": "cyan",
+          "title": "ASIENTOS CALEFACCIONADOS",
+          "desc_html": "Tapicería en cuero sintético con <strong>calefacción delantera</strong> de serie."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "LLAVE INTELIGENTE",
+          "desc_html": "Acceso manos libres, botón Start/Stop y <strong>encendido remoto</strong>."
+        }
+      ],
+      "cta": "VER CONFORT Y CARGA ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT Y CONECTIVIDAD",
+      "kicker": "TECNOLOGÍA PRÁCTICA PARA EL USO DIARIO",
+      "title_html": "CARGA <span class=\"amber\">INALÁMBRICA</span> Y <span class=\"cyan\">CLIMA</span>",
+      "image_path": "assets/elantra_charger.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "CARGADOR QI + USB-C",
+          "desc_html": "Carga inalámbrica en consola y <strong>puertos USB rápidos</strong> adelante y atrás."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "AIRE AUTOMÁTICO BIZONA",
+          "desc_html": "Control digital independiente con <strong>salidas de ventilación traseras</strong>."
+        },
+        {
+          "icon": "steering",
+          "accent": "amber",
+          "title": "MODOS DE MANEJO",
+          "desc_html": "Selector <strong>Eco, Normal y Sport</strong> que ajusta respuesta del acelerador."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "FRENO ELÉCTRICO EPB",
+          "desc_html": "Estacionamiento electrónico con <strong>AutoHold</strong> para tráfico urbano."
+        }
+      ],
+      "cta": "VER ESPACIO TRASERO ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "BATALLA DE 2.720 MM • AMPLIO ESPACIO PARA PIERNAS",
+      "title_html": "CABINA <span class=\"cyan\">AMPLIA</span> DE <span class=\"amber\">4,71 METROS</span>",
+      "image_path": "assets/elantra_rear_cabin.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "2.720 MM ENTRE EJES",
+          "desc_html": "Supera al Corolla en batalla y brinda <strong>gran espacio para piernas</strong> atrás."
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "BAÚL DE 402 L + FULL SIZE",
+          "desc_html": "Maletero más compacto que el Corolla por llevar <strong>rueda tamaño real</strong>."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CONFORT EN 2ª FILA",
+          "desc_html": "Salidas de aire traseras, apoyabrazos central y <strong>puertos USB-C</strong>."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "DISEÑO QUE DESTACA",
+          "desc_html": "Silueta tipo fastback muy moderna frente a sedanes tradicionales."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL • FINANCIAMIENTO DISPONIBLE",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 39.110,68",
+        "note_html": "Incluye <strong>IVA, placa, registro y traslado</strong>.<br>Financiamiento 50% inicial hasta 24 meses."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "3 AÑOS O",
+        "line2": "125.000 KM",
+        "sub_html": "8 colores oficiales • Respaldo directo en red <strong>Hyundai Venezuela</strong>."
+      },
+      "hero_cutout": "assets/elantra_titan_studio_cutout.png",
+      "hero_label": "HYUNDAI ELANTRA 2.0L A/T",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "TOYOTA",
+          "name": "COROLLA SEG",
+          "image": "../../../../assets_rivales/toyota_corolla_seg_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "MG MOTOR",
+          "name": "GT ALPHA",
+          "image": "../../../../assets_rivales/mg_gt_alpha_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HONDA",
+          "name": "NEW CITY EXL",
+          "image": "../../../../assets_rivales/honda_city_exl_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 39.111</span>?",
+      "image_path": "assets/elantra_grille_macro.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "Cabina vanguardista con <strong>doble pantalla de 10,25\"</strong> y carga inalámbrica.",
+          "<strong>Repuesto Full Size</strong>, 4 discos, 6 airbags y sensores delanteros y traseros.",
+          "<strong>2.720 mm entre ejes</strong> con excelente amplitud en la segunda fila.",
+          "Opción de <strong>financiamiento directo</strong> (50% inicial hasta 24 meses)."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "Suspensión trasera de <strong>barra torsional</strong> (Corolla equipa doble horquilla).",
+          "Maletero de <strong>402 litros</strong>, menor que Corolla (470 L) y City (519 L).",
+          "Neumáticos <strong>225/45 R17</strong> de perfil bajo sensibles a baches.",
+          "Garantía de <strong>3 años</strong> frente a 5 años en Toyota y Chery."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "HYUNDAI <span class=\"cyan\">ELANTRA 2.0L</span>",
+      "image_path": "assets/elantra_side_drive.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿ELANTRA O <span class=\"amber\">COROLLA?</span>",
+      "prompt_html": "Con ambos sedanes rondando los <strong>US$ 39.000</strong> en Venezuela: ¿eliges el diseño y pantallas del <strong>Hyundai Elantra</strong> o la reventa y suspensión trasera del <strong>Toyota Corolla</strong>?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

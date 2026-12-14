@@ -1,0 +1,542 @@
+{
+  "title": "TOYOTA YARIS CROSS G 1.5L CVT — MAGAZINE PRO v2.3",
+  "file_prefix": "Toyota_Yaris_Cross_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "toyota",
+  "brand_name": "TOYOTA",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • B-SUV COMPACTA",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL TOYOTA DE VENEZUELA",
+      "title_html": "TOYOTA <span class=\"amber\">YARIS CROSS</span> <span class=\"cyan\">G 1.5L</span>",
+      "image_path": "assets/yaris_cover_level.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "YARIS CROSS",
+        "font_size": 165,
+        "y": 465,
+        "grad_color": "#FF9E2C",
+        "mask_path": "M 175,815 L 250,520 L 420,445 L 685,445 L 830,520 L 900,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "5 AÑOS O 100.000 KM",
+        "sub": "+ 4 años o 40.000 km de servicio gratis",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO REF. VENEZUELA",
+        "price": "US$ 37.990",
+        "price_sub": "PMVP REF.*",
+        "specs_html": "<strong>Motor 1.5L (106 HP)</strong> • Caja CVT<br>Despeje líder 210 mm • 6 Airbags"
+      },
+      "card_right": {
+        "tag": "POSTVENTA TOYOTA",
+        "price": "4 AÑOS",
+        "price_sub": "SERVICIO GRATIS",
+        "specs_html": "<strong>4 años o 40.000 km incluidos</strong><br>Pantalla 10,1\" inalámbrica • 4 discos"
+      },
+      "strip_left": "<strong>CLAVE VE:</strong> 210 mm de despeje • Mantenimiento programado incluido",
+      "strip_right": "<strong>106 HP • 6 AIRBAGS</strong> • 210 MM",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "CONFIABILIDAD TOYOTA • 210 MM DE DESPEJE Y 4 AÑOS DE SERVICIO",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">YARIS CROSS</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/official_yc/toyocosta_16.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [
+        0.5,
+        0.58
+      ],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L 2NR-VE",
+          "sub": "4 Cilindros Dual VVT-i"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "106 HP",
+          "val_color": "amber",
+          "sub": "@ 6.000 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "CVT 7 VEL.",
+          "val_color": "cyan",
+          "sub": "Automática secuencial"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "138 Nm",
+          "sub": "@ 4.200 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "42 LITROS",
+          "sub": "Consumo urbano bajo"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "471 LITROS",
+          "val_color": "amber",
+          "sub": "Muy amplio en su clase"
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "label": "DESPEJE",
+          "value": "210 MM",
+          "sub": "Líder para vías irregulares"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "4 discos + VSC + HAC"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "210 MM DE DESPEJE AL SUELO Y 471 LITROS DE MALETERO",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/yariscross_dim_rembg.png",
+        "auto_cutout": "none",
+        "length": "4.310 mm",
+        "width": "1.770 mm",
+        "height": "1.615 mm",
+        "wheelbase": "2.620 mm",
+        "clearance": "210 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "471 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "suspension",
+          "label": "DESPEJE",
+          "value": "210 mm",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "42 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "MECÁNICA 1.5L ULTRA PROBADA • ENFOQUE EN DURABILIDAD",
+      "title_html": "MOTOR <span class=\"cyan\">1.5L</span> Y <span class=\"amber\">4 AÑOS</span> GRATIS",
+      "image_path": "assets/official_yc/toyocosta_22.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "1.5L DUAL VVT-I (106 HP)",
+          "desc_html": "Motor atmosférico sencillo, <strong>muy eficiente</strong> y de larga vida útil."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "CAJA CVT SUAVE",
+          "desc_html": "Simula 7 marchas con manejo relajado en el <strong>tráfico urbano</strong>."
+        },
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "MANTENIMIENTO GRATIS",
+          "desc_html": "<strong>4 años o 40.000 km</strong> de servicio programado incluidos en VE."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "106 HP Y TANQUE 42 L",
+          "desc_html": "Potencia modesta en adelantamientos y <strong>tanque compacto</strong> en viajes."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "210 MM DE DESPEJE • 4 FRENOS DE DISCO VENTILADOS",
+      "title_html": "DESPEJE <span class=\"cyan\">210 MM</span> Y <span class=\"amber\">4 DISCOS</span>",
+      "image_path": "assets/wheel_macro_hd.jpg",
+      "full_bleed": "cover",
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 175,
+          "target_y": 485,
+          "ring_r": 52,
+          "label_x": 535,
+          "label_y": 235,
+          "anchor_x": 535,
+          "anchor_y": 280,
+          "accent": "amber",
+          "title": "RINES 18\" BITONO",
+          "sub": "Gran presencia • 210 mm de despeje"
+        },
+        {
+          "target_x": 125,
+          "target_y": 670,
+          "ring_r": 38,
+          "label_x": 535,
+          "label_y": 385,
+          "anchor_x": 535,
+          "anchor_y": 430,
+          "accent": "cyan",
+          "title": "4 DISCOS VENTILADOS",
+          "sub": "Freno eléctrico EPB + AutoHold"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "210 MM DE ALTURA LIBRE",
+          "desc_html": "Supera con holgura a Creta, Jolion y Tiggo 4 en <strong>caminos irregulares</strong>."
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "title": "4 DISCOS + EPB AUTOHOLD",
+          "desc_html": "Frenos de disco en las 4 ruedas y <strong>freno electrónico</strong> de serie."
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "title": "RINES DE 18 PULGADAS",
+          "desc_html": "Buena presencia visual; exigen precaución en <strong>baches profundos</strong>."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ESTABILIDAD VSC + HAC",
+          "desc_html": "Control de estabilidad y asistente de arranque en pendientes."
+        }
+      ],
+      "cta": "VER SEGURIDAD ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "6 AIRBAGS DE SERIE • RESPALDO Y RED TOYOTA EN VENEZUELA",
+      "title_html": "<span class=\"cyan\">6 AIRBAGS</span> E ILUMINACIÓN <span class=\"amber\">LED</span>",
+      "image_path": "assets/official_yc/toyocosta_11.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "Frontales, laterales y de <strong>cortina</strong> para ambas filas de pasajeros."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "FAROS FULL LED",
+          "desc_html": "Ópticas afiladas con excelente proyección nocturna."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA Y SENSORES",
+          "desc_html": "Cámara de reversa y radares de estacionamiento de serie."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SIN TOYOTA SAFETY SENSE",
+          "desc_html": "La versión G en VE prescinde de paquete ADAS avanzado."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "PANTALLA 10,1\" INALÁMBRICA • CONECTIVIDAD MODERNA",
+      "title_html": "PANTALLA <span class=\"cyan\">10,1\"</span> <span class=\"amber\">INALÁMBRICA</span>",
+      "image_path": "assets/official_yc/toyogil_12.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "TÁCTIL 10,1\" FLOTANTE",
+          "desc_html": "<strong>Apple CarPlay y Android Auto inalámbricos</strong> de serie."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "SMART ENTRY + BOTÓN",
+          "desc_html": "Acceso sin llave y encendido por botón con iluminación azul."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CLIMA DIGITAL + ATRÁS",
+          "desc_html": "Aire acondicionado automático con <strong>salidas traseras</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "ASIENTOS EN TELA",
+          "desc_html": "Por US$ 37.990 la versión G equipa <strong>tapicería en tela</strong>."
+        }
+      ],
+      "cta": "VER CONFORT Y TECNOLOGÍA ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT Y DETALLES",
+      "kicker": "INTERIOR PRÁCTICO CON CLÚSTER DIGITAL DE 7\"",
+      "title_html": "ERGONOMÍA Y <span class=\"amber\">CONECTIVIDAD</span>",
+      "image_path": "assets/official_yc/toyogil_05.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "CLÚSTER DIGITAL 7\"",
+          "desc_html": "Lectura clara de telemetría, consumo y modos de conducción."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "PUERTOS USB-C",
+          "desc_html": "Conectividad práctica adelante y atrás para toda la familia."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "EPB + AUTOHOLD",
+          "desc_html": "Comodidad total en tráfico urbano denso."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "REVENTA GARANTIZADA",
+          "desc_html": "El emblema Toyota mantiene el <strong>mejor valor de reventa</strong> del país."
+        }
+      ],
+      "cta": "VER HABITABILIDAD ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "MALETERO LÍDER DE 471 LITROS Y PISO PLANO",
+      "title_html": "BAÚL DE <span class=\"amber\">471 LITROS</span>",
+      "image_path": "assets/official_yc/toyocosta_12.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "471 LITROS REALES",
+          "desc_html": "Uno de los <strong>maleteros más grandes</strong> entre las B-SUV compactas."
+        },
+        {
+          "icon": "seat",
+          "accent": "cyan",
+          "title": "RESPALDO ABATIBLE 60:40",
+          "desc_html": "Permite ampliar la zona de carga con piso aprovechable."
+        },
+        {
+          "icon": "passengers",
+          "accent": "amber",
+          "title": "2ª FILA CÓMODA",
+          "desc_html": "2.620 mm entre ejes con buena altura al techo y salidas de A/C."
+        },
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "5 AÑOS + 4 DE SERVICIO",
+          "desc_html": "Tranquilidad total en postventa oficial Toyota de Venezuela."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO REF. VENEZUELA",
+        "price": "US$ 37.990",
+        "note_html": "PMVP referencial oficial VE*.<br>Versión G 1.5L CVT • Red Toyota de Venezuela."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "5 AÑOS O",
+        "line2": "100.000 KM",
+        "sub_html": "Incluye <strong>4 años o 40.000 km</strong> de mantenimiento gratis."
+      },
+      "hero_cutout": "assets/yariscross_hero_rembg.png",
+      "hero_label": "TOYOTA YARIS CROSS G",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "HYUNDAI",
+          "name": "CRETA GLS",
+          "image": "../../../../assets_rivales/hyundai_creta_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 37.990</span>?",
+      "image_path": "assets/official_yc/toyogil_08.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>210 mm de despeje</strong>: referente absoluto para vías irregulares.",
+          "<strong>5 años de garantía + 4 años de mantenimiento gratis</strong> en Toyota VE.",
+          "<strong>6 airbags, 4 discos + EPB</strong>, pantalla 10,1\" inalámbrica y baúl 471 L.",
+          "La <strong>mayor red de postventa y valor de reventa</strong> en Venezuela."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>106 HP</strong> se quedan muy cortos frente a SUV turbo más económicas.",
+          "<strong>Tanque pequeño de 42 litros</strong> para viajes largos.",
+          "<strong>Asientos en tela</strong> y sin techo corredizo por casi US$ 38.000.",
+          "<strong>Rines 18\"</strong> con precio alto frente a Creta, Jolion y Tiggo 4."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "TOYOTA <span class=\"amber\">YARIS CROSS G</span>",
+      "image_path": "assets/official_yc/toyocosta_19.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿REVENTA O <span class=\"amber\">POTENCIA?</span>",
+      "prompt_html": "Con <strong>US$ 37.990</strong> en mano hoy en Venezuela: ¿pagas la reventa y el servicio gratis del <strong>Toyota Yaris Cross G</strong> o prefieres una <strong>SUV más potente y equipada</strong>?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

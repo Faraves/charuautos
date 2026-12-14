@@ -1,0 +1,538 @@
+{
+  "title": "JETTA VS5 1.4T — MAGAZINE PRO v2.3",
+  "file_prefix": "Jetta_VS5_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "jetta",
+  "brand_name": "JETTA",
+  "brand_sub": "GRUPO VOLKSWAGEN • BERA CARS VE",
+  "brand_accent": "cyan",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SUV COMPACTA MQB",
+      "kicker": "ANÁLISIS TÉCNICO • ALIANZA JETTA Y BERA CARS VENEZUELA",
+      "title_html": "JETTA <span class=\"cyan\">VS5</span> <span class=\"amber\">1.4 TURBO</span>",
+      "image_path": "assets/official_vs5/automoli_05.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "JETTA VS5",
+        "font_size": 195,
+        "y": 460,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 160,815 L 245,510 L 420,440 L 690,440 L 835,515 L 910,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "GRUPO VOLKSWAGEN",
+        "sub": "Motor EA211 + Plataforma MQB en Bera Cars",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO REF. BERA CARS VE",
+        "price": "US$ 29.900",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>Motor 1.4L Turbo VW EA211</strong> (147 HP)<br>250 Nm • Caja automática Aisin 6 vel."
+      },
+      "card_right": {
+        "tag": "INGENIERÍA ALEMANA",
+        "price": "MQB + 6AT",
+        "price_sub": "MULTI-LINK",
+        "specs_html": "<strong>Suspensión trasera independiente</strong><br>4 frenos de disco • Sunroof doble apertura"
+      },
+      "strip_left": "<strong>CLAVE VE:</strong> Mecánica Volkswagen EA211 + caja Aisin 6AT por menos de US$ 30k",
+      "strip_right": "<strong>147 HP</strong> • 250 NM • 482 L",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "PLATAFORMA VOLKSWAGEN MQB CON MOTOR 1.4 TSI Y CAJA AISIN 6AT",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">JETTA VS5</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/official_vs5/automoli_06.jpg",
+      "full_bleed": true,
+      "paste_y": 655,
+      "paste_h": 620,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [
+        0.5,
+        0.58
+      ],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.4L TURBO",
+          "sub": "VW EA211 4 cilindros"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "147 HP",
+          "val_color": "amber",
+          "sub": "0-100 km/h en 10 seg."
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "AUTO 6 VEL.",
+          "val_color": "cyan",
+          "sub": "Aisin 6AT convertidor"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "250 Nm",
+          "sub": "Empuje sólido en baja"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "CONSUMO",
+          "value": "7,08 L/100",
+          "sub": "Tanque de 51 litros"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "482 LITROS",
+          "val_color": "amber",
+          "sub": "Amplio uso familiar"
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "label": "SUSPENSIÓN",
+          "value": "MULTI-LINK",
+          "sub": "Independiente atrás • R18"
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "label": "FRENOS",
+          "value": "4 DISCOS",
+          "val_color": "cyan",
+          "sub": "ABS + HBA + HHC + ESP"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "4,42 METROS DE LARGO • PLATAFORMA MQB CON 482 L DE MALETERO",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/vs5_dim_rembg.png",
+        "auto_cutout": "none",
+        "length": "4.418 mm",
+        "width": "1.841 mm",
+        "height": "1.616 mm",
+        "wheelbase": "2.630 mm",
+        "clearance": "172 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "482 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "51 L",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "wheel",
+          "label": "RINES",
+          "value": "18\"",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "LA COMBINACIÓN MÁS PROBADA DEL GRUPO VOLKSWAGEN",
+      "title_html": "MOTOR <span class=\"cyan\">EA211 1.4T</span> Y <span class=\"amber\">AISIN 6AT</span>",
+      "image_path": "assets/official_vs5/wiki_12.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "1.4L TURBO EA211",
+          "desc_html": "<strong>147 HP y 250 Nm</strong>: el mismo bloque usado por Volkswagen Taos y Jetta."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "CAJA AISIN 6AT",
+          "desc_html": "Convertidor de par tradicional: <strong>más suave y durable</strong> en tráfico urbano."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "7,08 L / 100 KM",
+          "desc_html": "Consumo combinado eficiente y <strong>0 a 100 km/h en 10 segundos</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "INYECCIÓN DIRECTA",
+          "desc_html": "Por ser turbo TSI, requiere <strong>buen combustible y aceite sintético</strong> puntual."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "PLATAFORMA MQB • SUSPENSIÓN MULTI-LINK Y 4 DISCOS",
+      "title_html": "CHASIS <span class=\"cyan\">MQB</span> Y <span class=\"amber\">4 DISCOS</span>",
+      "image_path": "assets/wheel_macro_hd.jpg",
+      "full_bleed": "cover",
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "MULTI-LINK TRASERA",
+          "desc_html": "Suspensión <strong>independiente atrás</strong>: superior a la barra rígida en curvas y baches."
+        },
+        {
+          "icon": "brakes",
+          "accent": "amber",
+          "title": "4 FRENOS DE DISCO",
+          "desc_html": "Asistidos por <strong>ABS, HBA (frenado de emergencia)</strong> y asistente en pendientes HHC."
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "title": "NEUMÁTICOS 225/50 R18",
+          "desc_html": "Buen agarre en autopista con <strong>172 mm de despeje</strong> para ciudad."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "APLOMO ALEMÁN MQB",
+          "desc_html": "Dirección precisa y estabilidad destacada en carretera frente a rivales."
+        }
+      ],
+      "cta": "VER SEGURIDAD Y ASISTENCIAS ➔",
+      "callouts": [
+        {
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 545,
+          "label_y": 235,
+          "accent": "amber",
+          "title": "NEUMÁTICOS 225/50 R18",
+          "sub": "Rines 18\" bitono • 172 mm de despeje"
+        },
+        {
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 65,
+          "label_y": 485,
+          "accent": "cyan",
+          "title": "4 FRENOS DE DISCO",
+          "sub": "ABS + HBA + HHC • Suspensión Multi-Link"
+        }
+      ]
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "ESTRUCTURA VOLKSWAGEN MQB Y ASISTENCIAS ELECTRÓNICAS",
+      "title_html": "SEGURIDAD Y <span class=\"cyan\">ASISTENCIAS</span>",
+      "image_path": "assets/official_vs5/automoli_10.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "shield",
+          "accent": "cyan",
+          "title": "CONTROL DE ESTABILIDAD",
+          "desc_html": "<strong>ESP, ABS y HBA</strong> de serie para mantener trayectoria en frenadas bruscas."
+        },
+        {
+          "icon": "camera",
+          "accent": "amber",
+          "title": "CÁMARA Y SENSORES",
+          "desc_html": "Cámara de retroceso más <strong>sensores delanteros y traseros</strong> de fábrica."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "ASISTENTE HHC",
+          "desc_html": "Retiene el vehículo en <strong>pendientes pronunciadas</strong> sin retroceso al arrancar."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "ÓPTICAS LED",
+          "desc_html": "Buena proyección nocturna con luces diurnas LED integradas en el frontal."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y TECNOLOGÍA",
+      "kicker": "DISEÑO FUNCIONAL VOLKSWAGEN CON PANTALLA DE 10 PULGADAS",
+      "title_html": "CABINA <span class=\"cyan\">DIGITAL</span> DE <span class=\"amber\">10\"</span>",
+      "image_path": "assets/official_vs5/automoli_02.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "PANTALLA TÁCTIL 10\"",
+          "desc_html": "Sistema multimedia orientado al conductor con <strong>conectividad móvil</strong>."
+        },
+        {
+          "icon": "tacho",
+          "accent": "amber",
+          "title": "TABLERO DIGITAL",
+          "desc_html": "Cuadro de instrumentos digital claro con datos de viaje y consumo."
+        },
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "VOLANTE EN CUERO",
+          "desc_html": "Multifunción con controles integrados y ergonomía típica de VW."
+        },
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "ASIENTOS ELÉCTRICOS",
+          "desc_html": "Tapicería en <strong>ecocuero con ajuste eléctrico</strong> para el conductor."
+        }
+      ],
+      "cta": "VER CONFORT Y TECHO ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT Y DETALLES",
+      "kicker": "EQUIPAMIENTO FAMILIAR CON SUNROOF DE DOBLE APERTURA",
+      "title_html": "SUNROOF Y <span class=\"amber\">CONFORT</span>",
+      "image_path": "assets/official_vs5/automoli_03.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "SUNROOF DOBLE APERTURA",
+          "desc_html": "Techo corredizo eléctrico que aporta <strong>luz y ventilación</strong> a la cabina."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "CLIMA EFICIENTE",
+          "desc_html": "Aire acondicionado con buena distribución para el calor venezolano."
+        },
+        {
+          "icon": "key",
+          "accent": "cyan",
+          "title": "ACCESO PRÁCTICO",
+          "desc_html": "Controles físicos intuitivos para operar sin apartar la vista del camino."
+        },
+        {
+          "icon": "passengers",
+          "accent": "amber",
+          "title": "5 PLAZAS CÓMODAS",
+          "desc_html": "2.630 mm entre ejes con buen espacio para piernas en la segunda fila."
+        }
+      ],
+      "cta": "VER MALETERO Y USO DIARIO ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • MALETERO Y RESPALDO",
+      "kicker": "482 LITROS DE CARGA Y RED BERA CARS EN VENEZUELA",
+      "title_html": "ESPACIO Y <span class=\"cyan\">RESPALDO VE</span>",
+      "image_path": "assets/official_vs5/automoli_13.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "482 L DE MALETERO",
+          "desc_html": "Supera a Creta y Tiggo 4 en volumen útil para <strong>equipaje familiar</strong>."
+        },
+        {
+          "icon": "shield",
+          "accent": "cyan",
+          "title": "ALIANZA BERA CARS",
+          "desc_html": "Distribución oficial en Venezuela a través de la red de <strong>concesionarios Bera Cars</strong>."
+        },
+        {
+          "icon": "engine",
+          "accent": "amber",
+          "title": "MECÁNICA CONOCIDA",
+          "desc_html": "El 1.4T EA211 y la caja Aisin 6AT son <strong>muy conocidos por talleres VW</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "RED EN EXPANSIÓN",
+          "desc_html": "Conviene confirmar <strong>disponibilidad de repuestos de carrocería</strong> en tu ciudad."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">RESPALDO</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO REF. VENEZUELA",
+        "price": "US$ 29.900",
+        "note_html": "Precio referencial oficial anunciado por <strong>Bera Cars VE*</strong>.<br>Jetta VS5 1.4T Automática 6 velocidades."
+      },
+      "warranty_box": {
+        "tag": "DISTRIBUIDOR OFICIAL VE",
+        "line1": "BERA CARS",
+        "line2": "GRUPO VOLKSWAGEN",
+        "note_html": "Disponible en red oficial <strong>Bera Cars Venezuela</strong> con ingeniería VW MQB."
+      },
+      "hero_cutout": "assets/vs5_hero_rembg.png",
+      "auto_cutout": "none",
+      "hero_label": "JETTA VS5 1.4T",
+      "rivals": [
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "auto_cutout": "none",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png"
+        },
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "auto_cutout": "none",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png"
+        },
+        {
+          "brand": "HYUNDAI",
+          "name": "CRETA GLS",
+          "auto_cutout": "none",
+          "image": "../../../../assets_rivales/hyundai_creta_34.png"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE SUMA Y LO QUE DEBES EVALUAR ANTES DE COMPRAR",
+      "title_html": "BALANCE <span class=\"cyan\">TÉCNICO</span> <span class=\"amber\">VS5</span>",
+      "image_path": "assets/official_vs5/automoli_11.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>Motor 1.4T VW EA211 (250 Nm) + caja Aisin 6AT</strong>: mecánica probada y confiable.",
+          "<strong>Plataforma MQB con suspensión Multi-Link</strong> y 4 frenos de disco de serie.",
+          "<strong>Precio muy competitivo (US$ 29.900 ref.)</strong> frente a SUV compactas tradicionales.",
+          "<strong>Maletero amplio de 482 L</strong>, pantalla 10\", tablero digital y sunroof eléctrico."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>Marca nueva en Venezuela</strong>: red de repuestos de carrocería aún en consolidación.",
+          "<strong>Inyección directa turbo</strong>: exige gasolina de buena calidad y mantenimiento riguroso.",
+          "<strong>Acabados interiores sobrios</strong>: prioriza durabilidad funcional sobre lujo visual.",
+          "<strong>Sin paquete ADAS avanzado</strong> (frenado autónomo o mantenimiento de carril)."
+        ]
+      },
+      "cta": "PARTICIPA EN EL DEBATE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE CHARUAUTOS",
+      "kicker": "COMUNIDAD AUTOMOTRIZ EN VENEZUELA",
+      "title_html": "¿COMPRARÍAS LA <span class=\"cyan\">JETTA VS5</span>?",
+      "image_path": "assets/official_vs5/automoli_08.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "mega_question_html": "POR <span class=\"amber\">US$ 29.900</span>:<br>¿<span class=\"cyan\">JETTA VS5 1.4T</span> O UNA SUV CHINA?",
+      "prompt_html": "Motor <strong>Volkswagen EA211 + caja Aisin 6AT + suspensión Multi-Link</strong> a precio de entrada.<br>Cuéntanos en los comentarios si le darías el voto de confianza en Venezuela.",
+      "cta": "GUARDA Y COMPARTE ➔"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "title": "TOYOTA COROLLA SEG 2.0L A/T — MAGAZINE PRO v2.3",
+  "file_prefix": "Toyota_Corolla_SEG_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "toyota",
+  "brand_name": "TOYOTA",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SEDÁN COMPACTO",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL TOYOTA DE VENEZUELA",
+      "title_html": "TOYOTA <span class=\"cyan\">COROLLA</span> <span class=\"amber\">SEG 2.0L</span>",
+      "image_path": "assets/corolla_hero_avila.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "COROLLA",
+        "font_size": 210,
+        "y": 465,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 165,805 L 250,545 L 430,460 L 690,460 L 845,545 L 915,805 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "5 AÑOS O 100.000 KM",
+        "sub": "+ 4 años o 40.000 km de servicio gratis",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO REFERENCIAL VE",
+        "price": "US$ 39.750",
+        "price_sub": "PMVP REF.*",
+        "specs_html": "<strong>Incluye IVA e IGTF</strong> • Motor 2.0L (170 HP)<br>CVT 10 vel. con levas • Doble horquilla trasera"
+      },
+      "card_right": {
+        "tag": "POSTVENTA INCLUIDA",
+        "price": "4 AÑOS",
+        "price_sub": "O 40.000 KM",
+        "specs_html": "<strong>Mantenimiento gratuito</strong> • 7 Airbags<br>Clúster digital 12,3\" • Tapicería en cuero"
+      },
+      "strip_left": "<strong>VERSIÓN ÚNICA:</strong> Corolla SEG A/T (MZEA12L) • 7 Colores oficiales",
+      "strip_right": "<strong>170 HP • 7 AIRBAGS</strong> • TNGA",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "CORAZÓN DYNAMIC FORCE 2.0L Y PLATAFORMA TNGA",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">COROLLA</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/corolla_coast_rear.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [0.5, 0.58],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "2.0L M20A-FKS",
+          "sub": "Dynamic Force • 4 Cilindros"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "170 HP",
+          "val_color": "amber",
+          "sub": "@ 6.600 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "CVT 10 VEL.",
+          "val_color": "cyan",
+          "sub": "Direct-Shift con levas"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "200 Nm",
+          "sub": "@ 4.400 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "50 LITROS",
+          "sub": "Consumo mixto 7,5 L cada 100 km"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "470 LITROS",
+          "val_color": "amber",
+          "sub": "Amplio uso familiar"
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "label": "TRACCIÓN Y RINES",
+          "value": "FWD • R17",
+          "sub": "225/45 R17 + 4 discos"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "7 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "Incluye bolsa de rodilla"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "PLATAFORMA MODULAR TNGA • 4,63 M DE LARGO",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/corolla_red_side_blueprint.png",
+        "auto_cutout": "none",
+        "length": "4.630 mm",
+        "width": "1.780 mm",
+        "height": "1.435 mm",
+        "wheelbase": "2.700 mm",
+        "clearance": "165 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "470 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "PESO NETO",
+          "value": "1.370 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "50 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "INYECCIÓN DUAL D-4S • EFICIENCIA EN CIUDAD Y CARRETERA",
+      "title_html": "MOTOR <span class=\"cyan\">2.0L</span> Y CAJA <span class=\"amber\">CVT 10V</span>",
+      "image_path": "assets/corolla_engine_clean.jpg",
+      "full_bleed": true,
+      "paste_y": 220,
+      "paste_h": 720,
+      "top_blend_h": 250,
+      "bot_blend_start": 880,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "DYNAMIC FORCE 170 HP",
+          "desc_html": "4 cilindros aspirado con <strong>inyección dual D-4S</strong> y cadena de distribución."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "DIRECT-SHIFT CVT 10V",
+          "desc_html": "Primera marcha mecánica para arranques firmes y <strong>levas al volante</strong>."
+        },
+        {
+          "icon": "consumption",
+          "accent": "cyan",
+          "title": "7,5 L CADA 100 KM",
+          "desc_html": "Consumo combinado sobresaliente con tanque de <strong>50 litros</strong>."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "SIN TURBO NI COMPLICACIONES",
+          "desc_html": "Mecánica probada y <strong>4 años de servicio programado</strong> incluidos."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "ARQUITECTURA TNGA • ESTABILIDAD SUPERIOR EN CURVA",
+      "title_html": "NEUMÁTICOS Y <span class=\"cyan\">SUSPENSIÓN</span>",
+      "image_path": "assets/corolla_chassis_road.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 910,
+      "callouts": [
+        {
+          "target_x": 195,
+          "target_y": 865,
+          "ring_r": 50,
+          "label_x": 62,
+          "label_y": 310,
+          "anchor_x": 180,
+          "anchor_y": 388,
+          "accent": "amber",
+          "title": "RIN 17\" BITONO (225/45)",
+          "sub": "Perfil bajo deportivo • MacPherson del."
+        },
+        {
+          "target_x": 495,
+          "target_y": 895,
+          "ring_r": 52,
+          "label_x": 575,
+          "label_y": 310,
+          "anchor_x": 690,
+          "anchor_y": 388,
+          "accent": "cyan",
+          "title": "EJE TRASERO INDEPENDIENTE",
+          "sub": "Doble horquilla + discos en 4 ruedas"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "DOBLE HORQUILLA TRASERA",
+          "desc_html": "Suspensión trasera <strong>independiente</strong> que supera a rivales con eje rígido."
+        },
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "RINES 17\" PERFIL 45",
+          "desc_html": "Neumáticos <strong>225/45 R17</strong> con gran agarre; exigen cuidado en baches profundos."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 DISCOS + AUTO HOLD",
+          "desc_html": "Frenos de disco en las 4 ruedas y <strong>freno electrónico EPB</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "DESPEJE DE 165 MM",
+          "desc_html": "Altura correcta para sedán y <strong>rueda de repuesto temporal</strong> bajo piso."
+        }
+      ],
+      "cta": "VER SEGURIDAD E ILUMINACIÓN ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "ESTRUCTURA TNGA REFORZADA • PROTECCIÓN COMPLETA",
+      "title_html": "<span class=\"cyan\">7 AIRBAGS</span> E ILUMINACIÓN <span class=\"amber\">LED</span>",
+      "image_path": "assets/corolla_headlight_macro.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "7 BOLSAS DE AIRE",
+          "desc_html": "Frontales, laterales, cortina y <strong>airbag de rodilla</strong> para el conductor."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "VSC, TRC Y HAC",
+          "desc_html": "Control de estabilidad, tracción y <strong>asistente en pendientes</strong> de serie."
+        },
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "FAROS BI-LED AUTOMÁTICOS",
+          "desc_html": "Iluminación frontal y trasera <strong>Full LED</strong> con DRL y sensores."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SIN TOYOTA SAFETY SENSE",
+          "desc_html": "La especificación VE no equipa frenado autónomo ni alerta de carril."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y CONFORT",
+      "kicker": "ACABADOS SEG • ERGONOMÍA Y CALIDAD PERCIBIDA",
+      "title_html": "CABINA EN <span class=\"amber\">CUERO</span> Y CLIMA <span class=\"cyan\">BIZONA</span>",
+      "image_path": "assets/corolla_cockpit.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "TAPICERÍA EN CUERO",
+          "desc_html": "Asientos delanteros cómodos con <strong>ajuste eléctrico</strong> para el conductor."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CLIMA AUTOMÁTICO BIZONA",
+          "desc_html": "Control independiente piloto/copiloto con <strong>salidas de aire traseras</strong>."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "SMART ENTRY Y BOTÓN",
+          "desc_html": "Acceso sin llave, encendido por botón y <strong>espejos abatibles</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA Y SENSORES",
+          "desc_html": "Cámara de reversa más <strong>sensores de estacionamiento</strong> delanteros y traseros."
+        }
+      ],
+      "cta": "VER INSTRUMENTACIÓN 12,3\" ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • TECNOLOGÍA",
+      "kicker": "CLÚSTER DIGITAL DE 12,3\" • CONECTIVIDAD INALÁMBRICA",
+      "title_html": "TABLERO <span class=\"cyan\">12,3\"</span> Y PANTALLA <span class=\"amber\">9\"</span>",
+      "image_path": "assets/corolla_cluster.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "CLÚSTER FULL DIGITAL 12,3\"",
+          "desc_html": "Personalizable con <strong>modos de manejo</strong> y telemetría de consumo real."
+        },
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "MULTIMEDIA TÁCTIL 9\"",
+          "desc_html": "Compatible con <strong>Apple CarPlay y Android Auto</strong> inalámbricos."
+        },
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "VOLANTE MULTIFUNCIÓN",
+          "desc_html": "Forrado en cuero con <strong>control crucero</strong> y levas de cambio integradas."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "CARGADOR INALÁMBRICO",
+          "desc_html": "Base Qi en consola central y <strong>puertos USB-C</strong> delanteros y traseros."
+        }
+      ],
+      "cta": "VER HABITABILIDAD TRASERA ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "BATALLA DE 2.700 MM • USO FAMILIAR Y VIAJES LARGOS",
+      "title_html": "ESPACIO <span class=\"amber\">FAMILIAR</span> Y <span class=\"cyan\">470 LITROS</span>",
+      "image_path": "assets/corolla_seats.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "2ª FILA CONFORTABLE",
+          "desc_html": "<strong>2.700 mm entre ejes</strong> con apoyabrazos central y anclajes ISOFIX."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "SALIDAS DE A/C ATRÁS",
+          "desc_html": "Ductos dedicados y <strong>puertos USB-C</strong> para los pasajeros traseros."
+        },
+        {
+          "icon": "trunk",
+          "accent": "cyan",
+          "title": "MALETERO DE 470 L",
+          "desc_html": "Respaldo abatible <strong>60:40</strong> que amplía la capacidad de equipaje."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "REVENTA INDISCUTIBLE",
+          "desc_html": "La mayor red de concesionarios, repuestos y <strong>valor de reventa</strong> en VE."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO REF. VENEZUELA",
+        "price": "US$ 39.750",
+        "note_html": "PMVP referencial (<strong>incluye IVA e IGTF</strong>).<br>Versión única SEG CVT en 7 colores."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "5 AÑOS O",
+        "line2": "100.000 KM",
+        "sub_html": "Incluye <strong>4 años o 40.000 km</strong> de mantenimiento programado gratis."
+      },
+      "hero_cutout": "assets/corolla_blue_studio_cutout.png",
+      "hero_label": "TOYOTA COROLLA SEG 2.0L",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "HYUNDAI",
+          "name": "ELANTRA 2.0",
+          "image": "../../../../assets_rivales/hyundai_elantra_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "MG MOTOR",
+          "name": "GT ALPHA",
+          "image": "../../../../assets_rivales/mg_gt_alpha_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HONDA",
+          "name": "NEW CITY EXL",
+          "image": "../../../../assets_rivales/honda_city_exl_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 39.750</span>?",
+      "image_path": "assets/corolla_rain_wet.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "Motor <strong>2.0L Dynamic Force (170 HP)</strong> ágil, fiable y muy eficiente.",
+          "<strong>Suspensión trasera independiente</strong> (doble horquilla) y <strong>7 airbags</strong>.",
+          "<strong>5 años de garantía</strong> + <strong>4 años de mantenimiento gratis</strong>.",
+          "Clúster digital <strong>12,3\"</strong>, cuero y el mayor valor de reventa del país."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "No incorpora paquete ADAS (<strong>Toyota Safety Sense</strong>) en Venezuela.",
+          "Neumáticos <strong>225/45 R17</strong> de perfil bajo exigen cuidado en baches.",
+          "Rueda de repuesto temporal y <strong>sin techo corredizo</strong>.",
+          "Por casi <strong>US$ 40.000</strong> compite en presupuesto contra varias SUV."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "TOYOTA <span class=\"amber\">COROLLA SEG</span>",
+      "image_path": "assets/corolla_city_front.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿LO <span class=\"amber\">COMPRARÍAS?</span>",
+      "prompt_html": "Con <strong>US$ 39.750</strong> en mano hoy en Venezuela: ¿apuestas por la confiabilidad y reventa del <strong>Corolla SEG 2.0L</strong> o prefieres una <strong>SUV</strong> por el mismo presupuesto?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

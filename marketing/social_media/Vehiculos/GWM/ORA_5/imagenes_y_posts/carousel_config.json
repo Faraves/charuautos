@@ -1,0 +1,538 @@
+{
+  "title": "GWM ORA 5 LUXURY 1.5T — MAGAZINE PRO v2.3",
+  "file_prefix": "GWM_ORA_5_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "gwm",
+  "brand_name": "GWM ORA",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "cyan",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SUV COMPACTA 1.5T",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL GWM VENEZUELA (VERSIÓN LUXURY)",
+      "title_html": "GWM <span class=\"cyan\">ORA 5</span> <span class=\"amber\">LUXURY 1.5T</span>",
+      "image_path": "assets/official_ora5/gwmcl_14.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "ORA 5",
+        "font_size": 225,
+        "y": 465,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 160,815 L 250,510 L 420,440 L 690,440 L 835,515 L 910,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "6 AÑOS O 150.000 KM",
+        "sub": "Garantía oficial GWM Venezuela",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "VERSIÓN ÚNICA LUXURY VE",
+        "price": "1.5T • 7DCT",
+        "price_sub": "141 HP",
+        "specs_html": "<strong>Motor GW4G15M 1.5L Turbo</strong> (210 Nm)<br>Consumo mixto 14,4 km/L • Tanque 55 L"
+      },
+      "card_right": {
+        "tag": "EQUIPAMIENTO PREMIUM",
+        "price": "ADAS + 360°",
+        "price_sub": "14,6\" + 9 PARL.",
+        "specs_html": "<strong>6 Airbags + Crucero Adaptativo ACC</strong><br>Asientos ventilados/calefactados • Multi-Link"
+      },
+      "strip_left": "<strong>CLAVE VE:</strong> Versión gasolina 1.5T • Suspensión Multi-Link • 6 años de garantía",
+      "strip_right": "<strong>141 HP</strong> • 6 AIRBAGS • 175 MM",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "MOTOR 1.5L TURBO GW4G15M, CAJA 7DCT Y SUSPENSIÓN MULTI-LINK",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">ORA 5 LUXURY</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/official_ora5/gwmve_blog_01.png",
+      "full_bleed": true,
+      "paste_y": 655,
+      "paste_h": 620,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [
+        0.5,
+        0.58
+      ],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L TURBO",
+          "sub": "GW4G15M • Euro V • 2WD"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "141 HP",
+          "val_color": "amber",
+          "sub": "Rendimiento urbano ágil"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "7DCT DOBLE",
+          "val_color": "cyan",
+          "sub": "Automática 7 velocidades"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "210 Nm",
+          "sub": "4 modos de conducción"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "CONSUMO",
+          "value": "14,4 KM/L",
+          "sub": "Mixto • Tanque 55 L"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "362 LITROS",
+          "val_color": "amber",
+          "sub": "Portón trasero eléctrico"
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "label": "SUSPENSIÓN",
+          "value": "MULTI-LINK",
+          "sub": "Independiente • 225/60 R18"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "ADAS + ACC + Cámara 360°"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "4,47 METROS DE LARGO • 2.720 MM ENTRE EJES Y 175 MM DE DESPEJE",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/ora5_dim_rembg.png",
+        "auto_cutout": "none",
+        "length": "4.471 mm",
+        "width": "1.833 mm",
+        "height": "1.641 mm",
+        "wheelbase": "2.720 mm",
+        "clearance": "175 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "362 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "55 L",
+          "accent": "cyan"
+        },
+        {
+          "icon": "weight",
+          "label": "PESO VACÍO",
+          "value": "1.485 kg",
+          "accent": "amber"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "MOTOR 1.5 TURBO DE GASOLINA CON CAJA 7DCT Y START-STOP",
+      "title_html": "MOTOR <span class=\"cyan\">1.5T</span> Y CAJA <span class=\"amber\">7DCT</span>",
+      "image_path": "assets/official_ora5/gwmeu_16.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "BLOQUE GW4G15M 1.5T",
+          "desc_html": "<strong>141 HP y 210 Nm</strong> con tracción 2WD y norma Euro V."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "DOBLE EMBRAGUE 7DCT",
+          "desc_html": "Automática de <strong>7 velocidades</strong> con cambios rápidos y sistema Start-Stop."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "14,4 KM/L Y 55 LITROS",
+          "desc_html": "Consumo mixto eficiente con <strong>gran autonomía</strong> en ciudad y autopista."
+        },
+        {
+          "icon": "steering",
+          "accent": "amber",
+          "title": "4 MODOS DE MANEJO",
+          "desc_html": "Dirección asistida eléctrica con modos <strong>ECO, Deportivo, Estándar y Nieve</strong>."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "NEUMÁTICOS PERFIL 60 • SUSPENSIÓN MULTI-LINK Y 4 DISCOS",
+      "title_html": "MULTI-LINK Y <span class=\"amber\">PERFIL 60</span>",
+      "image_path": "assets/wheel_macro_hd.jpg",
+      "full_bleed": "cover",
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "MULTI-LINK TRASERA",
+          "desc_html": "Suspensión <strong>independiente en ambos ejes</strong> (McPherson + Multi-Link)."
+        },
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "FLANCO 225/60 R18",
+          "desc_html": "Perfil 60 ideal para absorber <strong>baches e irregularidades</strong> del asfalto."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 DISCOS + EPB AUTOHOLD",
+          "desc_html": "Discos ventilados adelante, sólidos atrás, <strong>freno eléctrico y AutoHold</strong>."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "TPMS Y 175 MM DESPEJE",
+          "desc_html": "Monitoreo de presión de neumáticos y <strong>buena altura libre</strong> al suelo."
+        }
+      ],
+      "cta": "VER SEGURIDAD Y ADAS ➔",
+      "callouts": [
+        {
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 545,
+          "label_y": 235,
+          "accent": "amber",
+          "title": "NEUMÁTICOS 225/60 R18",
+          "sub": "Flanco alto perfil 60 • 175 mm de despeje"
+        },
+        {
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 65,
+          "label_y": 485,
+          "accent": "cyan",
+          "title": "4 FRENOS DE DISCO",
+          "sub": "Ventilados adelante • EPB + AutoHold"
+        }
+      ]
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD Y ADAS",
+      "kicker": "6 AIRBAGS, CONTROL DE CRUCERO ADAPTATIVO Y CÁMARA 360°",
+      "title_html": "SEGURIDAD <span class=\"cyan\">6 AIRBAGS</span> Y <span class=\"amber\">ADAS</span>",
+      "image_path": "assets/official_ora5/gwmcl_12.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "Frontales duales, laterales delanteras y <strong>cortinas delanteras y traseras</strong>."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "PAQUETE ADAS + ACC",
+          "desc_html": "<strong>Control de crucero adaptativo</strong> y asistencias avanzadas a la conducción."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA PANORÁMICA 360°",
+          "desc_html": "Visión periférica completa más <strong>sensores de radar trasero</strong>."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "ESC + TCS + HHC + RMI",
+          "desc_html": "Control de estabilidad, tracción, pendientes y <strong>prevención de vuelcos</strong>."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "PANTALLA CENTRAL DE 14,6 PULGADAS + CLÚSTER DIGITAL DE 10,25\"",
+      "title_html": "PANTALLA <span class=\"cyan\">14,6\"</span> Y <span class=\"amber\">9 PARLANTES</span>",
+      "image_path": "assets/official_ora5/gwmeu_17.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "INFOENTRETENIMIENTO 14,6\"",
+          "desc_html": "<strong>Apple CarPlay y Android Auto inalámbricos</strong>, Bluetooth y comando de voz."
+        },
+        {
+          "icon": "tacho",
+          "accent": "amber",
+          "title": "CLÚSTER LCD 10,25\"",
+          "desc_html": "Tablero digital a color con brillo ajustable y <strong>cargador inalámbrico</strong>."
+        },
+        {
+          "icon": "audio",
+          "accent": "cyan",
+          "title": "AUDIO DE 9 PARLANTES",
+          "desc_html": "Sonido envolvente de fábrica con <strong>puertos USB adelante y atrás</strong>."
+        },
+        {
+          "icon": "steering",
+          "accent": "amber",
+          "title": "VOLANTE EN CUERO",
+          "desc_html": "Ajuste en 4 posiciones, <strong>luz ambiental</strong> y entrada/encendido sin llave."
+        }
+      ],
+      "cta": "VER CONFORT Y ASIENTOS ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT LUXURY",
+      "kicker": "ASIENTOS EN CUERO CON VENTILACIÓN, CALEFACCIÓN Y MEMORIA",
+      "title_html": "CONFORT <span class=\"amber\">PREMIUM</span> DE <span class=\"cyan\">SERIE</span>",
+      "image_path": "assets/official_ora5/gwmcl_08.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "VENTILACIÓN Y CALEFACCIÓN",
+          "desc_html": "Asientos delanteros en cuero <strong>ventilados y calefactados</strong> de serie."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "AJUSTE ELÉCTRICO + MEMORIA",
+          "desc_html": "Conductor <strong>eléctrico 6 dir. con memoria</strong>; pasajero eléctrico 4 direcciones."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "TECHO PANORÁMICO",
+          "desc_html": "Aporta máxima luminosidad junto a <strong>faros y limpiaparabrisas automáticos</strong>."
+        },
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "ILUMINACIÓN FULL LED",
+          "desc_html": "Faros LED delanteros y traseros, DRL y <strong>espejos plegables eléctricos</strong>."
+        }
+      ],
+      "cta": "VER CLIMA Y MALETERO ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "CLIMA DOBLE ZONA CON FILTRO CN95 Y PORTÓN TRASERO ELÉCTRICO",
+      "title_html": "CLIMA <span class=\"cyan\">DOBLE ZONA</span> Y <span class=\"amber\">PORTÓN</span>",
+      "image_path": "assets/official_ora5/gwmcl_18.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CLIMA AUTO DOBLE ZONA",
+          "desc_html": "Incluye <strong>salidas traseras</strong> y filtro de cabina <strong>CN95</strong> de alta pureza."
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "PORTÓN ELÉCTRICO (362 L)",
+          "desc_html": "Apertura motorizada cómoda; volumen de <strong>362 L más compacto</strong> que rivales."
+        },
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "2.720 MM ENTRE EJES",
+          "desc_html": "Amplio espacio para piernas en la segunda fila con <strong>ISOFIX y 3 apoyacabezas</strong>."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "DETALLES PRÁCTICOS",
+          "desc_html": "Ventanas de un toque con <strong>antipellizco</strong>, alarma y localizador de vehículo."
+        }
+      ],
+      "cta": "VER GARANTÍA Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • GARANTÍA Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "RESPALDO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "VERSIÓN OFICIAL VE",
+        "price": "LUXURY 1.5T",
+        "note_html": "Versión única a gasolina en <strong>GWM Venezuela*</strong>.<br>Consultar disponibilidad y precio en concesionarios."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL GWM",
+        "line1": "6 AÑOS O",
+        "line2": "150.000 KM",
+        "note_html": "Respaldo directo en red oficial <strong>GWM Venezuela</strong> (ficha oficial ORA 5)."
+      },
+      "hero_cutout": "assets/ora5_hero_rembg.png",
+      "auto_cutout": "none",
+      "hero_label": "GWM ORA 5 LUXURY",
+      "rivals": [
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HYUNDAI",
+          "name": "CRETA GLS",
+          "image": "../../../../assets_rivales/hyundai_creta_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DESTACA Y LO QUE DEBES EVALUAR EN LA VERSIÓN LUXURY",
+      "title_html": "BALANCE <span class=\"cyan\">TÉCNICO</span> <span class=\"amber\">ORA 5</span>",
+      "image_path": "assets/official_ora5/gwmeu_15.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>Equipamiento tope de segmento:</strong> pantalla 14,6\", 9 parlantes, asientos ventilados/calefactados y memoria.",
+          "<strong>Seguridad completa de serie:</strong> 6 airbags, ADAS, crucero adaptativo ACC y cámara 360°.",
+          "<strong>Chasis muy bien resuelto:</strong> suspensión trasera Multi-Link, 4 discos y neumáticos perfil 60.",
+          "<strong>Garantía líder de 6 años o 150.000 km</strong> con motor 1.5T gasolina y consumo de 14,4 km/L."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>Maletero de 362 litros:</strong> más justo para viajes largos familiares frente a rivales de 430–480 L.",
+          "<strong>Diseño retro-futurista polarizante:</strong> llama mucho la atención, no es para gustos conservadores.",
+          "<strong>Caja 7DCT doble embrague:</strong> requiere mantenimiento puntual y trato suave en tráfico pesado.",
+          "<strong>Potencia contenida (141 HP / 1.485 kg):</strong> prioriza confort y eficiencia sobre deportividad."
+        ]
+      },
+      "cta": "PARTICIPA EN EL DEBATE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE CHARUAUTOS",
+      "kicker": "COMUNIDAD AUTOMOTRIZ EN VENEZUELA",
+      "title_html": "¿TE COMPRARÍAS EL <span class=\"cyan\">GWM ORA 5</span>?",
+      "image_path": "assets/official_ora5/gwmve_mod_01.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "mega_question_html": "DISEÑO ÚNICO + <span class=\"cyan\">1.5T GASOLINA</span>:<br>¿<span class=\"amber\">ORA 5 LUXURY</span> O UNA SUV CLÁSICA?",
+      "prompt_html": "Pantalla <strong>14,6\", asientos ventilados, ADAS + 360° y 6 años de garantía</strong> en Venezuela.<br>Cuéntanos en los comentarios: ¿te conquista su diseño o prefieres algo más tradicional?",
+      "cta": "GUARDA Y COMPARTE ➔"
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "title": "HYUNDAI CRETA 1.5L GLS A/T — MAGAZINE PRO v2.3",
+  "file_prefix": "Hyundai_Creta_GLS_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "hyundai",
+  "brand_name": "HYUNDAI",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • B-SUV COMPACTA",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL HYUNDAI VENEZUELA",
+      "title_html": "HYUNDAI <span class=\"amber\">CRETA</span> <span class=\"cyan\">1.5L GLS</span>",
+      "image_path": "assets/creta_hero_merida.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "CRETA",
+        "font_size": 225,
+        "y": 465,
+        "grad_color": "#FF9E2C",
+        "mask_path": "M 185,815 L 255,520 L 420,440 L 680,440 L 820,520 L 885,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "3 AÑOS O 125.000 KM",
+        "sub": "Garantía oficial Hyundai Venezuela",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 36.863",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>US$ 36.862,56</strong> con IVA, placa y registro<br>Motor 1.5L (113 HP) • Automática 6 vel."
+      },
+      "card_right": {
+        "tag": "PUNTOS CLAVE DE SERIE",
+        "price": "6 AIRBAGS",
+        "price_sub": "+ PORTÓN ELÉCTRICO",
+        "specs_html": "<strong>Repuesto Full Size</strong> • 4 discos<br>Carga inalámbrica • Maletero 433 L"
+      },
+      "strip_left": "<strong>VERSIÓN VE:</strong> Creta 1.5L GLS A/T • ESC + HAC + PDW",
+      "strip_right": "<strong>113 HP • R17</strong> • 433 A 1.401 L",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "REDISEÑO 2026 • MECÁNICA 1.5L ATMOSFÉRICA Y CAJA 6AT",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">CRETA</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/creta_front_left.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [0.5, 0.58],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L MPI",
+          "sub": "4 Cilindros Aspirado"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "113 HP",
+          "val_color": "amber",
+          "sub": "@ 6.300 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "6AT CONV.",
+          "val_color": "cyan",
+          "sub": "Automática 6 velocidades"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "144 Nm",
+          "sub": "@ 4.500 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "40 LITROS",
+          "sub": "Tracción delantera 2WD"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "433 LITROS",
+          "val_color": "amber",
+          "sub": "Hasta 1.401 L abatido"
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "label": "RINES Y FRENOS",
+          "value": "R17 • 4 DISCOS",
+          "sub": "215/60 R17 + Full Size"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "ESC + HAC + sensores PDW"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "B-SUV COMPACTA • APROVECHAMIENTO FAMILIAR SOBRESALIENTE",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/creta_side_silver_blueprint.png",
+        "auto_cutout": "none",
+        "length": "4.330 mm",
+        "width": "1.790 mm",
+        "height": "1.635 mm",
+        "wheelbase": "2.610 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "433 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "CARGA ÚTIL",
+          "value": "425 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "40 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "CONFIABILIDAD TRADICIONAL • CERO TURBO",
+      "title_html": "MOTOR <span class=\"cyan\">1.5L MPI</span> Y CAJA <span class=\"amber\">6AT</span>",
+      "image_path": "assets/creta_engine_clean.jpg",
+      "full_bleed": true,
+      "paste_y": 220,
+      "paste_h": 720,
+      "top_blend_h": 250,
+      "bot_blend_start": 880,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "113 HP Y 144 NM",
+          "desc_html": "4 cilindros aspirado con <strong>inyección MPI</strong> pensada para durabilidad urbana."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "CAJA AUTOMÁTICA 6AT",
+          "desc_html": "Transmisión convencional de <strong>6 velocidades</strong>, fácil de mantener."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "TANQUE DE 40 LITROS",
+          "desc_html": "Capacidad justa en viajes largos frente a rivales de 48 a 51 litros."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "DESEMPEÑO TRANQUILO",
+          "desc_html": "Sin turbo: correcta en ciudad, pero <strong>justa en subidas</strong> a plena carga."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "PERFIL ALTO 215/60 R17 • PREPARADA PARA ASFALTO IRREGULAR",
+      "title_html": "NEUMÁTICOS Y <span class=\"cyan\">SUSPENSIÓN</span>",
+      "image_path": "assets/creta_wheel_macro.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 385,
+          "target_y": 380,
+          "ring_r": 50,
+          "label_x": 620,
+          "label_y": 235,
+          "anchor_x": 620,
+          "anchor_y": 275,
+          "accent": "amber",
+          "title": "NEUMÁTICOS 215/60 R17",
+          "sub": "Flanco alto ideal para asfalto irregular"
+        },
+        {
+          "target_x": 470,
+          "target_y": 545,
+          "ring_r": 36,
+          "label_x": 635,
+          "label_y": 385,
+          "anchor_x": 635,
+          "anchor_y": 415,
+          "accent": "cyan",
+          "title": "4 DISCOS + FULL SIZE",
+          "sub": "Frenos de disco + repuesto tamaño real"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "FLANCO ALTO 215/60 R17",
+          "desc_html": "Absorbe baches con soltura y <strong>protege los rines</strong> en uso diario."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 FRENOS DE DISCO",
+          "desc_html": "Frenado parejo con <strong>ABS, EBD</strong> y monitoreo de presión TPMS."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "REPUESTO FULL SIZE",
+          "desc_html": "Trae <strong>rueda auxiliar de tamaño completo</strong>, ventaja real en carretera."
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "SUSPENSIÓN CONFORTABLE",
+          "desc_html": "Delantera <strong>McPherson</strong> y barra torsional trasera robusta."
+        }
+      ],
+      "cta": "VER SEGURIDAD Y DISEÑO ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "6 AIRBAGS DE SERIE • ASISTENCIAS ELECTRÓNICAS",
+      "title_html": "<span class=\"cyan\">6 AIRBAGS</span> Y CONTROL <span class=\"amber\">ESC</span>",
+      "image_path": "assets/creta_rear_left.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "2 frontales, 2 laterales y <strong>2 de cortina</strong> protegiendo ambas filas."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ESC, HAC Y VSM",
+          "desc_html": "Control de estabilidad, asistente en pendientes y <strong>gestión de tracción</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA Y SENSORES PDW",
+          "desc_html": "Cámara de reversa con guías dinámicas y <strong>radares de estacionamiento</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SIN PAQUETE ADAS",
+          "desc_html": "No incluye frenado autónomo, cámara 360° ni alerta de punto ciego."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y CONECTIVIDAD",
+      "kicker": "INTERIOR RENOVADO • ERGONOMÍA PRÁCTICA",
+      "title_html": "CABINA <span class=\"amber\">MODERNA</span> Y <span class=\"cyan\">CARGA QI</span>",
+      "image_path": "assets/creta_cockpit.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "PANTALLA TÁCTIL 8\"",
+          "desc_html": "Compatible con <strong>Apple CarPlay y Android Auto</strong> de manejo intuitivo."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "CARGADOR INALÁMBRICO",
+          "desc_html": "Base Qi en consola central y <strong>puertos USB</strong> para carga rápida."
+        },
+        {
+          "icon": "key",
+          "accent": "cyan",
+          "title": "LLAVE INTELIGENTE",
+          "desc_html": "Acceso sin llave y <strong>encendido por botón</strong> con control crucero."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "AIRE CON SALIDAS ATRÁS",
+          "desc_html": "Buena climatización con <strong>ductos traseros</strong> para la segunda fila."
+        }
+      ],
+      "cta": "VER HABITABILIDAD TRASERA ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • HABITABILIDAD",
+      "kicker": "ESPACIO FAMILIAR • SIN TECHO PANORÁMICO EN GLS",
+      "title_html": "2ª FILA <span class=\"cyan\">CÓMODA</span> Y <span class=\"amber\">PRÁCTICA</span>",
+      "image_path": "assets/creta_rear_seats.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "AMPLIA ALTURA AL TECHO",
+          "desc_html": "Silueta cuadrada que ofrece <strong>gran espacio vertical</strong> para 3 adultos."
+        },
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "RESPALDO ABATIBLE 60:40",
+          "desc_html": "Amplía el maletero de <strong>433 L hasta 1.401 L</strong> con piso aprovechable."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "SALIDAS DE A/C Y USB",
+          "desc_html": "Comodidad pensada para viajes familiares con <strong>anclajes ISOFIX</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SIN TECHO CORREDIZO",
+          "desc_html": "La versión GLS comercializada en VE prescinde de techo panorámico."
+        }
+      ],
+      "cta": "VER PORTÓN Y USO DIARIO ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • PRACTICIDAD DIARIA",
+      "kicker": "PORTÓN TRASERO ELÉCTRICO • USO EN CIUDAD Y CARRETERA",
+      "title_html": "PORTÓN <span class=\"amber\">ELÉCTRICO</span> Y <span class=\"cyan\">433 LITROS</span>",
+      "image_path": "assets/creta_tailgate.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "APERTURA ELÉCTRICA",
+          "desc_html": "Portón trasero motorizado, detalle poco común en el <strong>segmento B-SUV</strong>."
+        },
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "FIRMA LUMÍNICA 2026",
+          "desc_html": "Nuevo frontal horizontal con <strong>luces LED diurnas</strong> y gran presencia."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "RED HYUNDAI VENEZUELA",
+          "desc_html": "Respaldo de marca tradicional y <strong>disponibilidad de consumibles</strong>."
+        },
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "7 COLORES OFICIALES",
+          "desc_html": "Gama sobria con buen comportamiento de <strong>valor de reventa</strong>."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL • VERSIÓN GLS AUTOMÁTICA",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 36.862,56",
+        "note_html": "Incluye <strong>IVA, placa, registro y traslado</strong>.<br>7 colores oficiales • Versión GLS 1.5L A/T."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "3 AÑOS O",
+        "line2": "125.000 KM",
+        "sub_html": "Respaldo tradicional directo en red <strong>Hyundai Venezuela</strong>."
+      },
+      "hero_cutout": "assets/creta_white_studio_cutout.png",
+      "hero_label": "HYUNDAI CRETA 1.5L GLS",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHANGAN",
+          "name": "CS35 MAX",
+          "image": "../../../../assets_rivales/changan_cs35_max_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 36.863</span>?",
+      "image_path": "assets/creta_overhead_highway.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>6 airbags</strong>, 4 frenos de disco y <strong>repuesto Full Size</strong> de serie.",
+          "Maletero muy práctico de <strong>433 litros</strong> con <strong>portón eléctrico</strong>.",
+          "Neumáticos <strong>215/60 R17</strong> de perfil alto muy cómodos en baches.",
+          "Mecánica <strong>1.5L sin turbo + caja 6AT</strong> sencilla y respaldo Hyundai."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>113 HP</strong> se quedan cortos frente a rivales turbo de 141–177 HP.",
+          "Tanque pequeño de <strong>40 litros</strong> limita la autonomía en carretera.",
+          "Sin cámara 360°, sin techo corredizo y pantalla más pequeña (8\").",
+          "Precio alto (<strong>US$ 36.862</strong>) frente a SUV mejor equipadas."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "HYUNDAI <span class=\"amber\">CRETA GLS</span>",
+      "image_path": "assets/creta_horizon_sunset.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿MARCA O <span class=\"amber\">POTENCIA?</span>",
+      "prompt_html": "Por <strong>US$ 36.862 todo incluido</strong> en Venezuela: ¿priorizas el respaldo tradicional de la <strong>Hyundai Creta 1.5L</strong> o eliges una <strong>SUV turbo</strong> con más tecnología por menos dinero?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

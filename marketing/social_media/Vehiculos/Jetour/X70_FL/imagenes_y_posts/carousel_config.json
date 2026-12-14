@@ -1,0 +1,542 @@
+{
+  "title": "JETOUR X70 FL 1.5T 7 PUESTOS — MAGAZINE PRO v2.3",
+  "file_prefix": "Jetour_X70_FL_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "jetour",
+  "brand_name": "JETOUR",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SUV 7 PUESTOS",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL JETOUR VENEZUELA",
+      "title_html": "JETOUR <span class=\"amber\">X70 FL</span> <span class=\"cyan\">7 PUESTOS</span>",
+      "image_path": "assets/official_x70fl/ian_png_01.png",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "X70 FL",
+        "font_size": 210,
+        "y": 465,
+        "grad_color": "#FF9E2C",
+        "mask_path": "M 175,815 L 250,520 L 420,445 L 685,445 L 830,520 L 900,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "5 AÑOS O 150.000 KM",
+        "sub": "Garantía oficial Jetour Venezuela",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO REF. CONCESIONARIOS VE",
+        "price": "US$ 33.356",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>3 filas para 7 pasajeros</strong> • Motor 1.5T<br>Apto 91 octanos • Caja 6DCT • 57 L tanque"
+      },
+      "card_right": {
+        "tag": "EQUIPAMIENTO FAMILIAR",
+        "price": "ADAS + 360°",
+        "price_sub": "SONIDO SONY",
+        "specs_html": "<strong>Techo panorámico</strong> • Portón eléctrico<br>Suspensión trasera Multi-Link • Rines 20\""
+      },
+      "strip_left": "<strong>3 FILAS REALES:</strong> 4,74 m de largo • 2.745 mm entre ejes",
+      "strip_right": "<strong>1.5T 91 OCT.</strong> • 7 PLAZAS",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "7 PASAJEROS CON MOTOR 1.5L TURBO Y SUSPENSIÓN MULTI-LINK",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">X70 FL</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/x70fl_slide02_official_bg.jpg",
+      "full_bleed": true,
+      "paste_y": 635,
+      "paste_h": 640,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [
+        0.5,
+        0.65
+      ],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L TURBO",
+          "sub": "MPFI • Apto 91 octanos"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "147 HP",
+          "val_color": "amber",
+          "sub": "@ 5.500 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "6DCT DOBLE",
+          "val_color": "cyan",
+          "sub": "Automática 6 velocidades"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "210 Nm",
+          "sub": "1.750 a 4.000 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "57 LITROS",
+          "sub": "Ideal para viajes largos"
+        },
+        {
+          "icon": "passengers",
+          "accent": "amber",
+          "label": "CAPACIDAD",
+          "value": "7 PLAZAS",
+          "val_color": "amber",
+          "sub": "3 filas de asientos"
+        },
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "label": "SUSPENSIÓN",
+          "value": "MULTI-LINK",
+          "sub": "Independiente atrás • R20"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "4 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "Con ADAS y cámara 360°"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "4,74 METROS DE LARGO • 3 FILAS PARA TODA LA FAMILIA",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/x70fl_dim_rembg.png",
+        "auto_cutout": "none",
+        "length": "4.743 mm",
+        "width": "1.900 mm",
+        "height": "1.720 mm",
+        "wheelbase": "2.745 mm",
+        "clearance": "160 mm"
+      },
+      "capacities": [
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "7 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "trunk",
+          "label": "MALETERO 5P",
+          "value": "438 L",
+          "accent": "cyan"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "57 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "wheel",
+          "label": "RINES",
+          "value": "20\"",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "MECÁNICA TURBO PROBADA PARA COMBUSTIBLE LOCAL",
+      "title_html": "MOTOR <span class=\"cyan\">1.5T</span> Y CAJA <span class=\"amber\">6DCT</span>",
+      "image_path": "assets/official_x70fl/vzla_int_3.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "1.5T APTO 91 OCTANOS",
+          "desc_html": "<strong>147 HP y 210 Nm</strong> con inyección multipunto tolerante al combustible VE."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "DOBLE EMBRAGUE 6DCT",
+          "desc_html": "Cambios progresivos con modos de manejo para ciudad y autopista."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "TANQUE DE 57 LITROS",
+          "desc_html": "Buena autonomía familiar incluso con <strong>aire acondicionado al máximo</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "CARGA COMPLETA",
+          "desc_html": "Con 7 ocupantes y equipaje, sus 147 HP ofrecen <strong>ritmo tranquilo</strong> en subida."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "SUSPENSIÓN INDEPENDIENTE • RINES DE 20 PULGADAS",
+      "title_html": "MULTI-LINK Y <span class=\"amber\">RINES 20\"</span>",
+      "image_path": "assets/wheel_macro_hd.jpg",
+      "full_bleed": "cover",
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 415,
+          "target_y": 385,
+          "ring_r": 52,
+          "label_x": 540,
+          "label_y": 235,
+          "anchor_x": 540,
+          "anchor_y": 280,
+          "accent": "amber",
+          "title": "RINES 20\" PERFIL 45",
+          "sub": "Gran presencia • Atención en baches"
+        },
+        {
+          "target_x": 515,
+          "target_y": 535,
+          "ring_r": 38,
+          "label_x": 540,
+          "label_y": 385,
+          "anchor_x": 540,
+          "anchor_y": 430,
+          "accent": "cyan",
+          "title": "4 DISCOS + MULTI-LINK",
+          "sub": "Independiente atrás + EPB AutoHold"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "suspension",
+          "accent": "cyan",
+          "title": "CONFORT MULTI-LINK",
+          "desc_html": "Eje trasero <strong>independiente</strong> que absorbe mejor las irregularidades."
+        },
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "RINES 20\" PERFIL 45",
+          "desc_html": "Llamativos visualmente, pero <strong>exigen cuidado en asfalto roto</strong>."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 DISCOS + AUTOHOLD",
+          "desc_html": "Frenado seguro con <strong>freno electrónico EPB</strong> para tráfico urbano."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "160 MM DE DESPEJE",
+          "desc_html": "Altura moderada para una SUV familiar de <strong>4,74 metros</strong>."
+        }
+      ],
+      "cta": "VER SEGURIDAD ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "PAQUETE ADAS COMPLETO • FRENADO AUTÓNOMO Y 360°",
+      "title_html": "PAQUETE <span class=\"cyan\">ADAS</span> Y CÁMARA <span class=\"amber\">360°</span>",
+      "image_path": "assets/official_x70fl/do_steering.png",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "shield",
+          "accent": "cyan",
+          "title": "FRENADO AUTÓNOMO AEB",
+          "desc_html": "Incluye alerta de colisión frontal, <strong>punto ciego BSD</strong> y carril LDW."
+        },
+        {
+          "icon": "camera",
+          "accent": "amber",
+          "title": "CÁMARA 360° HD",
+          "desc_html": "Facilita maniobras de estacionamiento en una carrocería de <strong>4,74 m</strong>."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "ESP, TCS, HAC Y HDC",
+          "desc_html": "Asistencias completas de estabilidad y control en pendientes."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SOLO 4 AIRBAGS",
+          "desc_html": "Punto clave a evaluar: <strong>no equipa bolsas de cortina</strong> para 2ª y 3ª fila."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "CABINA AMPLIA CON SONIDO SONY Y PANTALLAS DIGITALES",
+      "title_html": "SONIDO <span class=\"amber\">SONY</span> Y <span class=\"cyan\">COCKPIT DIGITAL</span>",
+      "image_path": "assets/official_x70fl/vzla_int_sc.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "AUDIO PREMIUM SONY",
+          "desc_html": "Sonido envolvente de fábrica por encima del promedio del segmento."
+        },
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "DOBLE PANTALLA DIGITAL",
+          "desc_html": "Clúster digital y multimedia táctil con <strong>conectividad móvil</strong>."
+        },
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "ECO-CUERO Y ELÉCTRICO",
+          "desc_html": "Acabados sobrios con <strong>ajuste eléctrico</strong> y buena ergonomía."
+        },
+        {
+          "icon": "key",
+          "accent": "cyan",
+          "title": "PORTÓN ELÉCTRICO",
+          "desc_html": "Apertura motorizada y acceso <strong>Smart Entry</strong> sin llave."
+        }
+      ],
+      "cta": "VER CONFORT Y TECNOLOGÍA ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT Y DETALLES",
+      "kicker": "TECHO PANORÁMICO GIGANTE PARA LAS 3 FILAS",
+      "title_html": "TECHO <span class=\"cyan\">PANORÁMICO</span> Y <span class=\"amber\">CONFORT</span>",
+      "image_path": "assets/official_x70fl/pm_3rows.png",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "star",
+          "accent": "cyan",
+          "title": "TECHO CORREDIZO XXL",
+          "desc_html": "Ilumina toda la cabina familiar y reduce sensación de encierro atrás."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "CLIMA PARA 3 FILAS",
+          "desc_html": "Salidas de aire dedicadas para mantener fresca toda la cabina."
+        },
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "VOLANTE MULTIFUNCIÓN",
+          "desc_html": "Forrado en cuero con <strong>control crucero</strong> y mandos de audio."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "ILUMINACIÓN FULL LED",
+          "desc_html": "Faros LED delanteros, antiniebla y <strong>luces diurnas DRL</strong>."
+        }
+      ],
+      "cta": "VER HABITABILIDAD ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "VERSATILIDAD PARA 7 OCUPANTES O GRAN CARGA",
+      "title_html": "3 FILAS Y <span class=\"amber\">ESPACIO REAL</span>",
+      "image_path": "assets/official_x70fl/do_skylight.png",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "amber",
+          "title": "7 PUESTOS CONFIGURABLES",
+          "desc_html": "Segunda fila corrediza y <strong>tercera fila abatible</strong> ideal para niños o viajes cortos."
+        },
+        {
+          "icon": "trunk",
+          "accent": "cyan",
+          "title": "GRAN BAÚL CON 5 PLAZAS",
+          "desc_html": "Al abatir la 3ª fila ofrece un <strong>maletero amplio y plano</strong>."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "CARGA INALÁMBRICA",
+          "desc_html": "Puertos USB distribuidos en cabina para viajes en familia."
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "title": "RELACIÓN VALOR-TAMAÑO",
+          "desc_html": "Muy difícil encontrar <strong>7 puestos + ADAS + Sony</strong> en este precio."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO REF. VENEZUELA",
+        "price": "US$ 33.356",
+        "note_html": "Precio referencial en concesionarios VE*.<br>Versión 1.5T 6DCT 7 puestos full equipada."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "5 AÑOS O",
+        "line2": "150.000 KM",
+        "sub_html": "Respaldo directo en red oficial <strong>Jetour Venezuela</strong>."
+      },
+      "hero_cutout": "assets/x70fl_hero_rembg.png",
+      "hero_label": "JETOUR X70 FL 1.5T",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HYUNDAI",
+          "name": "CRETA GLS",
+          "image": "../../../../assets_rivales/hyundai_creta_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHERY",
+          "name": "TIGGO 4 PRO MAX",
+          "image": "../../../../assets_rivales/chery_tiggo_4_pro_max_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 33.356</span>?",
+      "image_path": "assets/official_x70fl/pm_int.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>3 filas para 7 personas</strong> por debajo de US$ 34.000 en Venezuela.",
+          "Motor <strong>1.5T (91 octanos)</strong>, suspensión <strong>Multi-Link</strong> y tanque de 57 L.",
+          "<strong>Techo panorámico, sonido Sony, cámara 360°</strong>, portón eléctrico y ADAS.",
+          "Garantía sobresaliente de <strong>5 años o 150.000 km</strong>."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "<strong>Solo 4 airbags</strong>: carece de bolsas de cortina para la 2ª y 3ª fila.",
+          "<strong>Rines 20\" perfil 45</strong> requieren cuidado extra en vías con baches.",
+          "<strong>Despeje de 160 mm</strong> limitado para una SUV familiar larga.",
+          "147 HP resultan justos cuando viaja con <strong>7 pasajeros y equipaje</strong>."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "JETOUR <span class=\"amber\">X70 FL 7P</span>",
+      "image_path": "assets/official_x70fl/vzla_ext_1.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿7 PUESTOS O <span class=\"amber\">5 PUESTOS?</span>",
+      "prompt_html": "Con <strong>US$ 33.356</strong> en Venezuela: ¿te compras esta <strong>Jetour X70 FL de 7 puestos</strong> con ADAS y sonido Sony o prefieres una <strong>SUV de 5 puestos</strong> con 6 airbags?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

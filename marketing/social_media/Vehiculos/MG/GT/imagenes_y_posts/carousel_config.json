@@ -1,0 +1,541 @@
+{
+  "title": "MG GT ALPHA 1.5T 7DCT — MAGAZINE PRO v2.3",
+  "file_prefix": "MG_GT_Alpha_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "mg",
+  "brand_name": "MG MOTOR",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "amber",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • SEDÁN FASTBACK",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL MG VENEZUELA",
+      "title_html": "MG <span class=\"amber\">GT ALPHA</span> <span class=\"cyan\">1.5T</span>",
+      "image_path": "assets/gal_08.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "MG GT",
+        "font_size": 225,
+        "y": 465,
+        "grad_color": "#FF9E2C",
+        "mask_path": "M 175,815 L 250,520 L 420,445 L 685,445 L 830,520 L 900,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "160 HP • 185 LB-FT",
+        "sub": "Turbo apto 91 octanos • Caja 7DCT",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO WEB OFICIAL VE",
+        "price": "US$ 40.898",
+        "price_sub": "MGVZLA.COM*",
+        "specs_html": "<strong>Motor 1.5L Turbo (160 HP)</strong> • 91 octanos<br>Caja DCT 7 velocidades • 250 Nm torque"
+      },
+      "card_right": {
+        "tag": "EQUIPO DEPORTIVO",
+        "price": "ADAS + 360°",
+        "price_sub": "6 AIRBAGS",
+        "specs_html": "<strong>Sunroof eléctrico</strong> • Asientos deportivos<br>Calefacción delantera • Silueta fastback"
+      },
+      "strip_left": "<strong>FASTBACK TURBO:</strong> 6 colores oficiales en MG Venezuela",
+      "strip_right": "<strong>160 HP • 7DCT</strong> • CÁMARA 360°",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "SILUETA FASTBACK CON MOTOR 1.5L TURBO Y CAJA 7DCT",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DEL <span class=\"amber\">MG GT</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/gal_09.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [
+        0.5,
+        0.58
+      ],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L TURBO",
+          "sub": "Apto gasolina 91 octanos"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "160 HP",
+          "val_color": "amber",
+          "sub": "Respuesta deportiva"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "7DCT DOBLE",
+          "val_color": "cyan",
+          "sub": "Automática 7 velocidades"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "250 Nm",
+          "sub": "185 lb-ft desde bajas rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "50 LITROS",
+          "sub": "Equilibrio ciudad / ruta"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "401 LITROS",
+          "val_color": "amber",
+          "sub": "Apertura desde control"
+        },
+        {
+          "icon": "wheel",
+          "accent": "cyan",
+          "label": "TRACCIÓN Y RINES",
+          "value": "FWD • R17",
+          "sub": "4 frenos de disco + EPB"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "ADAS + Cámara 360°"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "SILUETA FASTBACK DE 4,67 M • PROPORCIONES DEPORTIVAS",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/mggt_dim_rembg.png",
+        "auto_cutout": "none",
+        "length": "4.675 mm",
+        "width": "1.842 mm",
+        "height": "1.480 mm",
+        "wheelbase": "2.680 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "401 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "50 L",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "power",
+          "label": "TORQUE",
+          "value": "250 Nm",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "160 HP Y 250 NM CON CAJA DE DOBLE EMBRAGUE 7DCT",
+      "title_html": "MOTOR <span class=\"amber\">1.5T</span> Y CAJA <span class=\"cyan\">7DCT</span>",
+      "image_path": "assets/gal_12.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "1.5T DE 160 HP",
+          "desc_html": "Aceleración contundente con <strong>185 lb-ft (250 Nm)</strong> de torque."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "DOBLE EMBRAGUE 7DCT",
+          "desc_html": "Cambios rápidos con <strong>levas al volante</strong> para manejo dinámico."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "APTO 91 OCTANOS",
+          "desc_html": "Calibrado para funcionar con <strong>gasolina disponible en Venezuela</strong>."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "PERFIL DEPORTIVO",
+          "desc_html": "Supera en torque a Corolla (200 Nm) y Elantra (192 Nm)."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "ESTÉTICA DEPORTIVA • EJE TRASERO DE BARRA DE TORSIÓN",
+      "title_html": "CHASIS <span class=\"cyan\">DEPORTIVO</span> Y <span class=\"amber\">4 DISCOS</span>",
+      "image_path": "assets/wheel_macro_hd.jpg",
+      "full_bleed": "cover",
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 240,
+          "target_y": 425,
+          "ring_r": 52,
+          "label_x": 540,
+          "label_y": 235,
+          "anchor_x": 540,
+          "anchor_y": 280,
+          "accent": "amber",
+          "title": "RINES 17\" BITONO",
+          "sub": "Estética deportiva • Despeje bajo"
+        },
+        {
+          "target_x": 215,
+          "target_y": 595,
+          "ring_r": 38,
+          "label_x": 540,
+          "label_y": 385,
+          "anchor_x": 540,
+          "anchor_y": 430,
+          "accent": "cyan",
+          "title": "4 DISCOS + EPB",
+          "sub": "Freno eléctrico + AutoHold de serie"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 DISCOS + EPB",
+          "desc_html": "Frenado firme con <strong>freno electrónico</strong> y función AutoHold."
+        },
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "RINES 17\" BITONO",
+          "desc_html": "Diseño agresivo que realza su <strong>silueta coupé de 4 puertas</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "EJE TRASERO RÍGIDO",
+          "desc_html": "Usa barra de torsión atrás (Corolla equipa <strong>doble horquilla</strong>)."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "DESPEJE BAJO",
+          "desc_html": "Su postura deportiva exige precaución en <strong>reductores de velocidad y baches</strong>."
+        }
+      ],
+      "cta": "VER SEGURIDAD ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "HASTA 6 AIRBAGS • PAQUETE ADAS Y CÁMARA 360°",
+      "title_html": "<span class=\"cyan\">6 AIRBAGS</span>, ADAS Y <span class=\"amber\">360°</span>",
+      "image_path": "assets/gal_02.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "Frontales, laterales y de <strong>cortina</strong> en versión Alpha."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ASISTENCIAS ADAS",
+          "desc_html": "Alerta de colisión frontal y <strong>aviso de cambio de carril</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA 360° HD",
+          "desc_html": "Visión periférica completa que <strong>no tienen Corolla ni Elantra</strong>."
+        },
+        {
+          "icon": "led",
+          "accent": "amber",
+          "title": "FAROS FULL LED",
+          "desc_html": "Iluminación agresiva y pilotos traseros con firma tipo garra."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "CABINA DEPORTIVA BITONO • ASIENTOS CALEFACTABLES",
+      "title_html": "INTERIOR <span class=\"amber\">DEPORTIVO</span> BITONO",
+      "image_path": "assets/gal_07.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "seat",
+          "accent": "amber",
+          "title": "BUTACAS CALEFACTABLES",
+          "desc_html": "Asientos deportivos bitono en <strong>eco-cuero con ajuste eléctrico</strong>."
+        },
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "PANTALLA TÁCTIL 10,1\"",
+          "desc_html": "Compatible con <strong>Apple CarPlay y Android Auto</strong> + clúster digital."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "SUNROOF ELÉCTRICO",
+          "desc_html": "Techo corredizo de serie que <strong>no ofrece el Corolla SEG</strong>."
+        },
+        {
+          "icon": "key",
+          "accent": "cyan",
+          "title": "SMART ENTRY + BOTÓN",
+          "desc_html": "Encendido por botón, freno eléctrico y consola orientada al piloto."
+        }
+      ],
+      "cta": "VER CONFORT Y TECNOLOGÍA ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • CONFORT Y DETALLES",
+      "kicker": "DISEÑO FASTBACK QUE ROBA TODAS LAS MIRADAS",
+      "title_html": "DISEÑO <span class=\"cyan\">FASTBACK</span> DE IMPACTO",
+      "image_path": "assets/gal_05.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "PARRILLA DIGITAL FLAME",
+          "desc_html": "Frontal agresivo inspirado en coupés europeos con <strong>doble escape</strong>."
+        },
+        {
+          "icon": "ac",
+          "accent": "cyan",
+          "title": "CLIMA DIGITAL",
+          "desc_html": "Aire acondicionado automático con <strong>salidas de aire traseras</strong>."
+        },
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "6 ALTAVOCES",
+          "desc_html": "Buena acústica en cabina y conectividad USB rápida."
+        },
+        {
+          "icon": "steering",
+          "accent": "cyan",
+          "title": "VOLANTE EN D",
+          "desc_html": "Base plana deportiva con levas y control de velocidad crucero."
+        }
+      ],
+      "cta": "VER HABITABILIDAD ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "HABITABILIDAD TRASERA Y MALETERO DE 401 LITROS",
+      "title_html": "2ª FILA Y <span class=\"amber\">401 LITROS</span>",
+      "image_path": "assets/gal_06.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "TAPICERÍA BITONO ATRÁS",
+          "desc_html": "Buena presentación con <strong>apoyabrazos central</strong> e ISOFIX."
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "MALETERO DE 401 L",
+          "desc_html": "Apertura remota desde la llave; capacidad similar al Elantra (402 L)."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "CAÍDA DE TECHO COUPÉ",
+          "desc_html": "La línea fastback reduce ligeramente la <strong>altura libre trasera</strong>."
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "title": "RESPALDO MG VENEZUELA",
+          "desc_html": "Comercializado oficialmente por la red <strong>MG Motor Venezuela</strong>."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO WEB OFICIAL VE",
+        "price": "US$ 40.898",
+        "note_html": "Precio publicado en <strong>mgvzla.com</strong>*.<br>Versión Alpha 1.5T 7DCT full equipada."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "6 AÑOS O",
+        "line2": "120.000 KM",
+        "sub_html": "Respaldo oficial en concesionarios <strong>MG Motor Venezuela</strong>."
+      },
+      "hero_cutout": "assets/mggt_hero_cutout.png",
+      "hero_label": "MG GT ALPHA 1.5T",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "TOYOTA",
+          "name": "COROLLA SEG",
+          "image": "../../../../assets_rivales/toyota_corolla_seg_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HYUNDAI",
+          "name": "ELANTRA 2.0",
+          "image": "../../../../assets_rivales/hyundai_elantra_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HONDA",
+          "name": "NEW CITY EXL",
+          "image": "../../../../assets_rivales/honda_city_exl_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 40.898</span>?",
+      "image_path": "assets/gal_10.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "Motor <strong>1.5L Turbo (160 HP / 250 Nm)</strong> apto para 91 octanos + 7DCT.",
+          "<strong>Cámara 360°, ADAS, sunroof eléctrico</strong> y butacas deportivas calefactables.",
+          "<strong>6 airbags</strong> y diseño fastback que destaca frente a sedanes sobrios.",
+          "Garantía extensa de <strong>6 años o 120.000 km</strong> en MG Venezuela."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "Precio web de <strong>US$ 40.898</strong> supera al Toyota Corolla SEG ($39.750).",
+          "Suspensión trasera de <strong>barra de torsión</strong> frente a doble horquilla.",
+          "<strong>Despeje bajo</strong> que exige cuidado en baches y rampas.",
+          "Reventa menos inmediata frente a sedanes japoneses tradicionales."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "MG <span class=\"amber\">GT ALPHA 1.5T</span>",
+      "image_path": "assets/gal_14.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿TURBO O <span class=\"amber\">JAPONÉS?</span>",
+      "prompt_html": "Por <strong>US$ 40.898</strong> en Venezuela: ¿te vas por el estilo fastback turbo y cámara 360° del <strong>MG GT Alpha</strong> o prefieres un <strong>Toyota Corolla / SUV</strong> por ese precio?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}

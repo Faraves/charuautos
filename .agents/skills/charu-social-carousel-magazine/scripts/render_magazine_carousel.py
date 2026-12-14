@@ -74,6 +74,12 @@ ICONS_SVG = {
 
 # Logos vectoriales limpios de marcas automotrices (alta nitidez en cabecera)
 BRAND_LOGOS_SVG = {
+    "jetta": """
+    <svg width="48" height="38" viewBox="0 0 120 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 18 L108 18 L92 66 C86 82 72 90 60 90 C48 90 34 82 28 66 Z" stroke="#FFFFFF" stroke-width="5.5" fill="rgba(255,255,255,0.06)"/>
+      <path d="M36 30 L84 30 L74 58 C71 66 65 71 58 71 C51 71 45 66 42 58 L54 58 C56 61 62 61 64 56 L70 40 L36 40 Z" fill="#FFFFFF"/>
+    </svg>
+    """,
     "honda": """
     <svg width="46" height="38" viewBox="0 0 120 98" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="4" y="4" width="112" height="90" rx="22" stroke="#FFFFFF" stroke-width="6.5" fill="rgba(255,255,255,0.06)"/>
@@ -97,6 +103,46 @@ BRAND_LOGOS_SVG = {
       <ellipse cx="60" cy="48" rx="54" ry="42" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.06)"/>
       <path d="M60 15 L72 48 L60 80 L48 48 Z" fill="#FFFFFF"/>
       <path d="M36 52 L60 28 L84 52 L75 52 L60 37 L45 52 Z" fill="#FF9E2C"/>
+    </svg>
+    """,
+    "toyota": """
+    <svg width="58" height="40" viewBox="0 0 130 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="65" cy="44" rx="56" ry="36" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.04)"/>
+      <ellipse cx="65" cy="31" rx="35" ry="13" stroke="#FFFFFF" stroke-width="5.2"/>
+      <ellipse cx="65" cy="44" rx="14" ry="34" stroke="#FFFFFF" stroke-width="5.2"/>
+    </svg>
+    """,
+    "hyundai": """
+    <svg width="60" height="36" viewBox="0 0 140 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="70" cy="42" rx="62" ry="34" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.04)"/>
+      <path d="M46 13 C40 31 35 51 30 70 L42 68 C45 55 48 48 53 45 C61 40 73 41 84 37 C89 35 93 29 97 15 L85 16 C82 28 79 33 74 35 C65 38 54 38 49 41 L57 12 Z" fill="#FFFFFF"/>
+      <path d="M107 14 C101 33 96 52 91 71 L80 69 C83 56 86 48 90 42 C93 36 95 27 97 15 Z" fill="#FFFFFF"/>
+    </svg>
+    """,
+    "chery": """
+    <svg width="60" height="38" viewBox="0 0 140 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="70" cy="43" rx="62" ry="34" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.04)"/>
+      <path d="M22 63 C34 45 48 24 62 12 L78 12 C92 24 106 45 118 63 L103 63 C92 47 82 32 70 21 C58 32 48 47 37 63 Z" fill="#FFFFFF"/>
+      <path d="M51 45 L89 45 L83 54 L57 54 Z" fill="#FFFFFF"/>
+    </svg>
+    """,
+    "jetour": """
+    <svg width="106" height="34" viewBox="0 0 220 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="214" height="60" rx="10" stroke="#FFFFFF" stroke-width="4.5" fill="rgba(255,255,255,0.06)"/>
+      <text x="110" y="47" text-anchor="middle" font-family="'Oswald', sans-serif" font-weight="700" font-size="36" letter-spacing="8" fill="#FFFFFF">JETOUR</text>
+    </svg>
+    """,
+    "volkswagen": """
+    <svg width="44" height="44" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="44" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.04)"/>
+      <path d="M24 22 L42 64 L50 47 L58 64 L76 22" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 38 L39 82 L50 58 L61 82 L82 38" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    """,
+    "mg": """
+    <svg width="46" height="44" viewBox="0 0 104 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="30,6 74,6 98,30 98,70 74,94 30,94 6,70 6,30" stroke="#FFFFFF" stroke-width="6" fill="rgba(255,255,255,0.05)"/>
+      <text x="52" y="66" text-anchor="middle" font-family="'Oswald', sans-serif" font-weight="700" font-size="44" letter-spacing="2" fill="#FFFFFF">MG</text>
     </svg>
     """,
 }
@@ -291,18 +337,25 @@ def make_magazine_scene(
             )
             canvas.paste(bot_ext, (0, bot_y))
 
-        # Costura suavizada (crossfade de 48px en paste_y y bot_y)
+        # Costura suavizada (crossfade de 64px en paste_y y en bot_y para eliminar cortes horizontales)
         arr = np.array(canvas, dtype=np.float32)
+        blurred = np.array(
+            canvas.filter(ImageFilter.GaussianBlur(radius=14)), dtype=np.float32
+        )
         if paste_y > 0:
-            seam_h = min(56, paste_y, paste_h // 4)
-            blurred = np.array(
-                canvas.filter(ImageFilter.GaussianBlur(radius=10)), dtype=np.float32
-            )
+            seam_h = min(64, paste_y, paste_h // 4)
             for dy in range(-seam_h, seam_h):
                 yy = paste_y + dy
                 if 0 <= yy < 1350:
                     w_b = 1.0 - abs(dy) / float(seam_h)
-                    arr[yy, :, :] = arr[yy, :, :] * (1.0 - 0.45 * w_b) + blurred[yy, :, :] * (0.45 * w_b)
+                    arr[yy, :, :] = arr[yy, :, :] * (1.0 - 0.65 * w_b) + blurred[yy, :, :] * (0.65 * w_b)
+        if bot_y < 1350:
+            seam_bh = min(72, 1350 - bot_y, paste_h // 3)
+            for dy in range(-seam_bh, seam_bh):
+                yy = bot_y + dy
+                if 0 <= yy < 1350:
+                    w_b = 1.0 - abs(dy) / float(seam_bh)
+                    arr[yy, :, :] = arr[yy, :, :] * (1.0 - 0.78 * w_b) + blurred[yy, :, :] * (0.78 * w_b)
 
         t_col = np.array(top_rgb, dtype=np.float32)
         b_col = np.array(bot_rgb, dtype=np.float32)
@@ -394,21 +447,21 @@ html, body {{
 }}
 .callout-tag {{
   position: absolute; z-index: 24;
-  background: rgba(9, 13, 22, 0.62);
-  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  border: 1.5px solid #00F2FE; border-radius: 12px;
-  padding: 8px 16px; box-shadow: 0 10px 24px rgba(0,0,0,0.55);
+  background: rgba(8, 12, 22, 0.80);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(255,255,255,0.22); border-left: 5.5px solid #00F2FE; border-radius: 14px;
+  padding: 11px 20px; box-shadow: 0 12px 28px rgba(0,0,0,0.68);
   white-space: nowrap;
 }}
-.callout-tag.amber {{ border-color: #FF9E2C; }}
+.callout-tag.amber {{ border-left-color: #FF9E2C; }}
 .callout-title {{
-  font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 22px;
-  color: #00F2FE; text-transform: uppercase; line-height: 1.05; letter-spacing: 0.8px;
+  font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 28px;
+  color: #00F2FE; text-transform: uppercase; line-height: 1.04; letter-spacing: 0.9px;
 }}
 .callout-tag.amber .callout-title {{ color: #FF9E2C; }}
 .callout-sub {{
-  font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px;
-  color: #F8FAFC; line-height: 1.15; margin-top: 2px;
+  font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 20px;
+  color: #F8FAFC; line-height: 1.18; margin-top: 4px;
 }}
 
 /* HEADER UNIFICADO CON LOGO + NOMBRE DE MARCA (SEPARADOR VERTICAL COCKPIT, CERO "/") */
@@ -1024,14 +1077,19 @@ def build_callouts_html(slide_cfg):
         accent = c.get("accent", "cyan")
         col = "#FF9E2C" if accent == "amber" else "#00F2FE"
         ring_r = c.get("ring_r", 34)
-        # Línea guía desde borde de la etiqueta hasta el objetivo
         ax = c.get("anchor_x", lx + 80)
-        ay = c.get("anchor_y", ly + 32)
-        svg_parts.append(
-            f'<circle cx="{tx}" cy="{ty}" r="{ring_r}" fill="rgba(0,0,0,0.12)" stroke="{col}" stroke-width="3" stroke-dasharray="8,5"/>'
-            f'<circle cx="{tx}" cy="{ty}" r="7" fill="{col}"/>'
-            f'<line x1="{ax}" y1="{ay}" x2="{tx}" y2="{ty}" stroke="{col}" stroke-width="2.6"/>'
-        )
+        ay = c.get("anchor_y", ly + 42)
+        # Codo técnico limpio (polyline ortogonal + diagonal con halo oscuro de contraste)
+        elbow_x = ax + (tx - ax) * 0.35
+        pts = f"{ax},{ay} {elbow_x:.1f},{ay} {tx},{ty}"
+        if not c.get("no_line"):
+            svg_parts.append(
+                f'<polyline points="{pts}" fill="none" stroke="rgba(0,0,0,0.72)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'<circle cx="{tx}" cy="{ty}" r="{ring_r}" fill="rgba(0,0,0,0.14)" stroke="{col}" stroke-width="3.4" stroke-dasharray="10,6"/>'
+                f'<circle cx="{tx}" cy="{ty}" r="11" fill="rgba(0,0,0,0.75)"/>'
+                f'<circle cx="{tx}" cy="{ty}" r="7.5" fill="{col}" stroke="#FFFFFF" stroke-width="2.2"/>'
+            )
         cls = "callout-tag amber" if accent == "amber" else "callout-tag"
         sub_h = f'<div class="callout-sub">{c["sub"]}</div>' if c.get("sub") else ""
         tags_parts.append(
@@ -1179,7 +1237,7 @@ def build_slide_html(slide_cfg, brand_html, common_css, idx, total_slides, base_
             <div class="dim-stage">
               <div class="dim-capsule" style="height:562px; display:flex; align-items:center; justify-content:center;">
                 <div class="dim-capsule-glow" style="bottom:48px; height:110px;"></div>
-                <img src="{hero_b64}" style="max-width:780px; max-height:400px; object-fit:contain; margin-top:26px; filter:drop-shadow(0 28px 28px rgba(0,0,0,0.88)); z-index:5;" alt="Dimensiones" />
+                <img src="{hero_b64}" style="max-width:750px; max-height:330px; object-fit:contain; margin-top:70px; filter:drop-shadow(0 28px 28px rgba(0,0,0,0.88)); z-index:5;" alt="Dimensiones" />
                 <svg class="dim-svg-overlay" viewBox="0 0 976 562">
                   <!-- Cota Largo inferior -->
                   <line x1="100" y1="516" x2="848" y2="516" stroke="#FF9E2C" stroke-width="2.6"/>
@@ -1562,12 +1620,114 @@ def find_browser():
     return next((p for p in candidates if os.path.exists(p)), None)
 
 
+def validate_carousel_config(cfg, base_dir, strict=False):
+    """
+    Auditoría automática de calidad (estándar Honda City / GWM Haval Jolion) para que
+    modelos ligeros (como Hydrogen) no degraden el formato ni la calidad visual.
+    """
+    import re
+
+    errors = []
+    warnings = []
+    slides = cfg.get("slides", [])
+    dock_types = [s.get("dock_type") for s in slides]
+
+    if "cover_hero" not in dock_types and "dual_cover" not in dock_types:
+        errors.append("Falta slide de portada ('cover_hero').")
+    if "spec_grid" not in dock_types:
+        errors.append("Falta slide de datos clave ('spec_grid').")
+    if "dimensions_blueprint" not in dock_types:
+        errors.append("Falta slide de dimensiones ('dimensions_blueprint').")
+    if "price_warranty_rivals" not in dock_types:
+        errors.append("Falta slide de precio, garantía y rivales ('price_warranty_rivals').")
+    if "verdict_clean" not in dock_types:
+        errors.append("Falta slide de Balance Objetivo ('verdict_clean': LO MÁS DESTACADO vs PUNTOS A EVALUAR).")
+    if "cta_closing" not in dock_types:
+        errors.append("Falta slide final de cierre ('cta_closing').")
+
+    slang_patterns = [
+        (r"\bhuecos?\b", "hueco(s) -> baches"),
+        (r"\bbateas?\b", "batea(s) -> irregularidades"),
+        (r"\bcauchos?\b", "caucho(s) -> neumáticos"),
+        (r"\bcolas?\b", "cola(s) -> tráfico urbano"),
+        (r"\bsincr[oó]nic[oa]s?\b", "sincrónico -> transmisión manual"),
+        (r"\bveredicto\b", "veredicto -> balance objetivo / conclusiones"),
+        (r"polic[ií]as?\s+acostados?", "policías acostados -> reductores de velocidad"),
+    ]
+
+    def _check_transparent_cutout(rel_p, label_str):
+        fp = os.path.join(base_dir, rel_p)
+        if not os.path.exists(fp):
+            errors.append(f"{label_str}: archivo no encontrado '{rel_p}'.")
+            return
+        im_chk = Image.open(fp)
+        if im_chk.mode != "RGBA":
+            errors.append(f"{label_str}: '{rel_p}' NO tiene fondo transparente (modo {im_chk.mode}). Recórtalo con rembg antes de usar auto_cutout='none'.")
+            return
+        arr_a = np.array(im_chk)[:, :, 3]
+        border_a = np.concatenate([arr_a[0, :], arr_a[-1, :], arr_a[:, 0], arr_a[:, -1]])
+        if float(np.mean(border_a < 180)) < 0.25:
+            errors.append(f"{label_str}: '{rel_p}' es un rectángulo opaco sin recorte limpio de fondo (borde transparente < 25%).")
+
+    seen_imgs = {}
+    for i, s in enumerate(slides, 1):
+        dt = s.get("dock_type", "")
+        ip = s.get("image_path", "")
+        if ip and ip in seen_imgs and not s.get("allow_shared_bg", False):
+            errors.append(f"Slide {i:02d} repite la misma imagen '{ip}' del Slide {seen_imgs[ip]:02d}. Cada slide debe usar una foto/ángulo distinto.")
+        if ip:
+            seen_imgs[ip] = i
+
+        if dt in ("cover_hero", "dual_cover"):
+            if not s.get("overlap_text"):
+                errors.append(f"Slide {i:02d} (cover_hero): falta 'overlap_text' (marca de agua gigante detrás del vehículo).")
+            if not s.get("floating_pill"):
+                warnings.append(f"Slide {i:02d} (cover_hero): se recomienda 'floating_pill' con garantía oficial.")
+        elif dt == "spec_grid":
+            n_specs = len(s.get("specs", []))
+            if n_specs != 8:
+                errors.append(f"Slide {i:02d} (spec_grid): tiene {n_specs} tarjetas; el estándar canónico exige exactamente 8 (4x2).")
+            if s.get("full_bleed") is True and (s.get("paste_y", 250) + s.get("paste_h", 760) < 1220):
+                warnings.append(f"Slide {i:02d} (spec_grid): paste_y+paste_h < 1220; usa paste_y=660, paste_h=620 o full_bleed='cover' para evitar corte inferior.")
+        elif dt == "dimensions_blueprint":
+            dim = s.get("dimensions", {})
+            if dim.get("layout_mode") == "hero_single" and dim.get("auto_cutout", "white") == "none" and dim.get("hero_image"):
+                _check_transparent_cutout(dim["hero_image"], f"Slide {i:02d} (dimensions_blueprint)")
+        elif dt == "feature_cards":
+            n_cards = len(s.get("cards", []))
+            if n_cards != 4:
+                errors.append(f"Slide {i:02d} (feature_cards): tiene {n_cards} tarjetas; usa exactamente 4 (cuadrícula 2x2 como City/Jolion, nunca 3 columnas apretadas).")
+        elif dt == "price_warranty_rivals":
+            if len(s.get("rivals", [])) != 3:
+                errors.append(f"Slide {i:02d} (price_warranty_rivals): debe incluir exactamente 3 rivales en fila inferior.")
+            if s.get("auto_cutout", "white") == "none" and s.get("hero_cutout"):
+                _check_transparent_cutout(s["hero_cutout"], f"Slide {i:02d} (price_warranty_rivals)")
+            lbl = s.get("hero_label", "")
+            if lbl.upper().startswith("PROTAGONISTA:"):
+                s["hero_label"] = lbl.split(":", 1)[1].strip()
+                warnings.append(f"Slide {i:02d}: se eliminó prefijo redundante 'PROTAGONISTA:' de hero_label.")
+
+        # Chequear español neutro en los textos del slide
+        slide_text = json.dumps(s, ensure_ascii=False)
+        for pat, hint in slang_patterns:
+            if re.search(pat, slide_text, re.IGNORECASE):
+                errors.append(f"Slide {i:02d}: modismo prohibido detectado ({hint}).")
+
+    for w in warnings:
+        print(f"[QUALITY WARN] {w}")
+    for e in errors:
+        print(f"[QUALITY ERROR] {e}")
+    if strict and errors:
+        raise RuntimeError(f"Validación estricta fallida con {len(errors)} error(es). Corrige carousel_config.json antes de renderizar.")
+
+
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python3 render_magazine_carousel.py <path_to_carousel_config.json> [--only 1,4,9]")
+        print("Usage: python3 render_magazine_carousel.py <path_to_carousel_config.json> [--only 1,4,9] [--strict]")
         sys.exit(1)
 
     cfg_path = os.path.abspath(sys.argv[1])
+    strict_mode = "--strict" in sys.argv
     only_slides = None
     if "--only" in sys.argv:
         only_idx = sys.argv.index("--only")
@@ -1579,6 +1739,8 @@ def main():
     base_dir = os.path.dirname(cfg_path)
     with open(cfg_path, "r", encoding="utf-8") as f:
         cfg = json.load(f)
+
+    validate_carousel_config(cfg, base_dir, strict=strict_mode)
 
     slides = cfg.get("slides", [])
     total_slides = len(slides)

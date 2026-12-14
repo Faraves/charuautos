@@ -1,0 +1,536 @@
+{
+  "title": "CHERY TIGGO 4 PRO MAX 1.5L CVT — MAGAZINE PRO v2.3",
+  "file_prefix": "Chery_Tiggo_4_Pro_Max_v2_Slide",
+  "output_subdir": "slides_png",
+  "brand_logo_key": "chery",
+  "brand_name": "CHERY",
+  "brand_sub": "VENEZUELA",
+  "brand_accent": "cyan",
+  "slides": [
+    {
+      "slide_num": 1,
+      "dock_type": "cover_hero",
+      "badge": "01 DE 12 • B-SUV COMPACTA",
+      "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL CHERY VENEZUELA",
+      "title_html": "CHERY <span class=\"cyan\">TIGGO 4</span> <span class=\"amber\">PRO MAX</span>",
+      "image_path": "assets/tiggo4_hero_coast.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 940,
+      "overlap_text": {
+        "text": "TIGGO 4",
+        "font_size": 215,
+        "y": 465,
+        "grad_color": "#00F2FE",
+        "mask_path": "M 185,815 L 250,515 L 420,440 L 685,440 L 825,515 L 885,815 Z"
+      },
+      "floating_pill": {
+        "icon": "shield",
+        "title": "5 AÑOS O 150.000 KM",
+        "sub": "Garantía oficial Chery Venezuela",
+        "style": "top: 278px; right: 54px;"
+      },
+      "card_left": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 29.524",
+        "price_sub": "REF. VE*",
+        "specs_html": "<strong>US$ 29.523,61</strong> con IVA, placa y traslado<br>Base sin impuestos US$ 24.590 • Caja CVT"
+      },
+      "card_right": {
+        "tag": "EQUIPAMIENTO PRO MAX",
+        "price": "20,5\" LCD",
+        "price_sub": "DOBLE PANTALLA",
+        "specs_html": "<strong>6 Airbags</strong> • 4 Discos + EPB AutoHold<br>Encendido remoto • Eco-cuero • 51 L tanque"
+      },
+      "strip_left": "<strong>VERSIÓN ÚNICA:</strong> 1.5L Automática CVT • 114 HP • 143 Nm",
+      "strip_right": "<strong>215/60 R17 • AUTO HOLD</strong> • 6 AIRBAGS",
+      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+    },
+    {
+      "slide_num": 2,
+      "dock_type": "spec_grid",
+      "badge": "02 DE 12 • FICHA MECÁNICA",
+      "kicker": "REDISEÑO PRO MAX 2026 • EQUIPAMIENTO LÍDER BAJO US$ 30K",
+      "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">TIGGO 4</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/tiggo4_coast_left.jpg",
+      "full_bleed": true,
+      "paste_y": 668,
+      "paste_h": 608,
+      "top_blend_h": 240,
+      "bot_blend_start": 1200,
+      "crop_centering": [0.5, 0.58],
+      "grid_top": 248,
+      "specs": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "label": "MOTOR",
+          "value": "1.5L DVVT",
+          "sub": "4 Cilindros Aspirado"
+        },
+        {
+          "icon": "power",
+          "accent": "amber",
+          "label": "POTENCIA",
+          "value": "114 HP",
+          "val_color": "amber",
+          "sub": "@ 6.150 rpm"
+        },
+        {
+          "icon": "transmission",
+          "accent": "cyan",
+          "label": "TRANSMISIÓN",
+          "value": "CVT 5 VEL.",
+          "val_color": "cyan",
+          "sub": "Automática suave FWD"
+        },
+        {
+          "icon": "torque",
+          "accent": "amber",
+          "label": "TORQUE",
+          "value": "143 Nm",
+          "sub": "@ 4.000 rpm"
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "label": "TANQUE",
+          "value": "51 LITROS",
+          "sub": "Gran autonomía en ruta"
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "label": "MALETERO",
+          "value": "340 LITROS",
+          "val_color": "amber",
+          "sub": "Carga útil de 500 kg"
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "label": "FRENOS Y RINES",
+          "value": "4 DISCOS • R17",
+          "sub": "EPB + AutoHold • 215/60"
+        },
+        {
+          "icon": "airbag",
+          "accent": "amber",
+          "label": "SEGURIDAD",
+          "value": "6 AIRBAGS",
+          "val_color": "cyan",
+          "sub": "ESP + TCS + HAC de serie"
+        }
+      ],
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+    },
+    {
+      "slide_num": 3,
+      "dock_type": "dimensions_blueprint",
+      "badge": "03 DE 12 • DIMENSIONES",
+      "kicker": "CARROCERÍA PRÁCTICA • 4,32 M DE LARGO Y 1,83 M DE ANCHO",
+      "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/caracas_night.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.94,
+      "dimensions": {
+        "layout_mode": "hero_single",
+        "hero_image": "assets/tiggo4_side_studio_cutout.png",
+        "auto_cutout": "none",
+        "length": "4.320 mm",
+        "width": "1.831 mm",
+        "height": "1.652 mm",
+        "wheelbase": "2.630 mm"
+      },
+      "capacities": [
+        {
+          "icon": "trunk",
+          "label": "MALETERO",
+          "value": "340 L",
+          "accent": "amber"
+        },
+        {
+          "icon": "weight",
+          "label": "CARGA ÚTIL",
+          "value": "500 kg",
+          "accent": "cyan"
+        },
+        {
+          "icon": "passengers",
+          "label": "CAPACIDAD",
+          "value": "5 Plazas",
+          "accent": "amber"
+        },
+        {
+          "icon": "fuel",
+          "label": "TANQUE",
+          "value": "51 L",
+          "accent": "cyan"
+        }
+      ],
+      "cta": "VER MOTOR Y CAJA ➔"
+    },
+    {
+      "slide_num": 4,
+      "dock_type": "feature_cards",
+      "badge": "04 DE 12 • TREN MOTRIZ",
+      "kicker": "MECÁNICA ATMOSFÉRICA SENCILLA • ENFOQUE URBANO",
+      "title_html": "MOTOR <span class=\"cyan\">1.5L</span> Y TANQUE DE <span class=\"amber\">51 LITROS</span>",
+      "image_path": "assets/tiggo4_viaduct_right.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "engine",
+          "accent": "cyan",
+          "title": "1.5L ASPIRADO 114 HP",
+          "desc_html": "Motor sencillo sin turbo, económico de mantener y <strong>probado en ciudad</strong>."
+        },
+        {
+          "icon": "transmission",
+          "accent": "amber",
+          "title": "CAJA CVT 5 VELOCIDADES",
+          "desc_html": "Entrega lineal y confortable pensada para el <strong>tráfico urbano diario</strong>."
+        },
+        {
+          "icon": "fuel",
+          "accent": "cyan",
+          "title": "TANQUE DE 51 LITROS",
+          "desc_html": "Supera a rivales de 40 a 48 L, dando <strong>mayor autonomía en carretera</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "RESPUESTA MODERADA",
+          "desc_html": "Con 143 Nm no busca deportividad; exige anticipar rebases en subida."
+        }
+      ],
+      "cta": "VER CHASIS Y RODAJE ➔"
+    },
+    {
+      "slide_num": 5,
+      "dock_type": "feature_cards",
+      "badge": "05 DE 12 • CHASIS Y RODAJE",
+      "kicker": "PERFIL ALTO 215/60 R17 • FRENO ELECTRÓNICO EPB",
+      "title_html": "RINES <span class=\"amber\">17\"</span>, 4 DISCOS Y <span class=\"cyan\">EPB</span>",
+      "image_path": "assets/tiggo4_wheel_macro.jpg",
+      "full_bleed": "cover",
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "callouts": [
+        {
+          "target_x": 310,
+          "target_y": 350,
+          "ring_r": 50,
+          "label_x": 625,
+          "label_y": 225,
+          "anchor_x": 625,
+          "anchor_y": 265,
+          "accent": "amber",
+          "title": "NEUMÁTICOS 215/60 R17",
+          "sub": "Perfil alto ideal para asfalto irregular"
+        },
+        {
+          "target_x": 405,
+          "target_y": 530,
+          "ring_r": 36,
+          "label_x": 645,
+          "label_y": 380,
+          "anchor_x": 645,
+          "anchor_y": 410,
+          "accent": "cyan",
+          "title": "DISCOS EN LAS 4 RUEDAS",
+          "sub": "Freno eléctrico EPB + AutoHold"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "wheel",
+          "accent": "amber",
+          "title": "NEUMÁTICOS 215/60 R17",
+          "desc_html": "Rines de aluminio de 17\" con <strong>flanco alto</strong> que absorbe baches."
+        },
+        {
+          "icon": "brakes",
+          "accent": "cyan",
+          "title": "4 DISCOS + EPB AUTOHOLD",
+          "desc_html": "Discos en las 4 ruedas y <strong>freno electrónico</strong> con retención automática."
+        },
+        {
+          "icon": "suspension",
+          "accent": "amber",
+          "title": "CHASIS ROBUSTO",
+          "desc_html": "Delantera independiente <strong>McPherson</strong> y barra torsional trasera."
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "title": "REPUESTO TEMPORAL",
+          "desc_html": "Equipa neumático auxiliar <strong>tipo T</strong> bajo el piso del maletero."
+        }
+      ],
+      "cta": "VER SEGURIDAD INTEGRAL ➔"
+    },
+    {
+      "slide_num": 6,
+      "dock_type": "feature_cards",
+      "badge": "06 DE 12 • SEGURIDAD",
+      "kicker": "ESTRUCTURA REFORZADA • PROTECCIÓN COMPLETA BAJO US$ 30K",
+      "title_html": "<span class=\"cyan\">6 AIRBAGS</span> Y CONTROL <span class=\"amber\">ESP</span>",
+      "image_path": "assets/tiggo4_safety_wireframe.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "airbag",
+          "accent": "cyan",
+          "title": "6 BOLSAS DE AIRE",
+          "desc_html": "2 frontales, 2 laterales y <strong>2 de cortina</strong> de serie en Venezuela."
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "title": "ESP, TCS Y HAC",
+          "desc_html": "Control de estabilidad, tracción y <strong>asistente en pendientes</strong>."
+        },
+        {
+          "icon": "camera",
+          "accent": "cyan",
+          "title": "CÁMARA + SENSORES",
+          "desc_html": "Cámara de reversa con guías y <strong>sensores delanteros y traseros</strong>."
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "title": "SIN CÁMARA 360°",
+          "desc_html": "Por su rango de precio prescinde de visión 360° y asistencias ADAS."
+        }
+      ],
+      "cta": "ENTRAR A CABINA ➔"
+    },
+    {
+      "slide_num": 7,
+      "dock_type": "feature_cards",
+      "badge": "07 DE 12 • CABINA Y PANTALLAS",
+      "kicker": "DOBLE PANTALLA PANORÁMICA • ENCENDIDO REMOTO",
+      "title_html": "CABINA <span class=\"amber\">20,5\"</span> Y <span class=\"cyan\">ECO-CUERO</span>",
+      "image_path": "assets/tiggo4_dual_screens.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "DOBLE PANTALLA 10,25\" × 2",
+          "desc_html": "Clúster digital unido a <strong>pantalla táctil</strong> con CarPlay y Android Auto."
+        },
+        {
+          "icon": "key",
+          "accent": "amber",
+          "title": "ENCENDIDO REMOTO",
+          "desc_html": "Enciende el motor desde el control para <strong>enfriar la cabina</strong> antes de subir."
+        },
+        {
+          "icon": "seat",
+          "accent": "cyan",
+          "title": "TAPICERÍA ECO-CUERO",
+          "desc_html": "Acabado moderno con <strong>6 altavoces</strong> y ajuste manual del conductor."
+        },
+        {
+          "icon": "ac",
+          "accent": "amber",
+          "title": "A/A DIGITAL Y 4 USB",
+          "desc_html": "Climatizador digital y <strong>3 puertos USB-A más 1 USB-C</strong> en cabina."
+        }
+      ],
+      "cta": "VER CLÚSTER DIGITAL ➔"
+    },
+    {
+      "slide_num": 8,
+      "dock_type": "feature_cards",
+      "badge": "08 DE 12 • INSTRUMENTACIÓN",
+      "kicker": "TELEMETRÍA EN PANTALLA • MODOS DE CONDUCCIÓN",
+      "title_html": "CLÚSTER <span class=\"cyan\">10,25\"</span> EN <span class=\"amber\">ESPAÑOL</span>",
+      "image_path": "assets/tiggo4_cluster.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "screen",
+          "accent": "cyan",
+          "title": "COMPUTADORA A BORDO",
+          "desc_html": "Muestra <strong>consumo instantáneo</strong>, autonomía restante y alertas de puerta."
+        },
+        {
+          "icon": "steering",
+          "accent": "amber",
+          "title": "VOLANTE MULTIFUNCIÓN",
+          "desc_html": "Controles de audio, <strong>velocidad crucero</strong> y ajuste de altura/profundidad."
+        },
+        {
+          "icon": "led",
+          "accent": "cyan",
+          "title": "ILUMINACIÓN FULL LED",
+          "desc_html": "Faros LED frontales y <strong>barra trasera continua</strong> del rediseño Max."
+        },
+        {
+          "icon": "audio",
+          "accent": "amber",
+          "title": "6 ALTAVOCES + BT",
+          "desc_html": "Conectividad fluida con <strong>Apple CarPlay y Android Auto</strong>."
+        }
+      ],
+      "cta": "VER HABITABILIDAD TRASERA ➔"
+    },
+    {
+      "slide_num": 9,
+      "dock_type": "feature_cards",
+      "badge": "09 DE 12 • HABITABILIDAD",
+      "kicker": "BATALLA DE 2.630 MM • RESPALDO ABATIBLE 60:40",
+      "title_html": "ESPACIO <span class=\"amber\">FAMILIAR</span> Y <span class=\"cyan\">500 KG</span>",
+      "image_path": "assets/tiggo4_seats.jpg",
+      "full_bleed": true,
+      "paste_y": 215,
+      "paste_h": 740,
+      "top_blend_h": 240,
+      "bot_blend_start": 900,
+      "cards": [
+        {
+          "icon": "passengers",
+          "accent": "cyan",
+          "title": "2ª FILA EN ECO-CUERO",
+          "desc_html": "Espacio cómodo para la familia con <strong>apoyabrazos central</strong> e ISOFIX."
+        },
+        {
+          "icon": "star",
+          "accent": "amber",
+          "title": "2 PUERTOS USB ATRÁS",
+          "desc_html": "Conectividad lista para pasajeros traseros y <strong>salidas de aire</strong>."
+        },
+        {
+          "icon": "weight",
+          "accent": "cyan",
+          "title": "500 KG DE CARGA ÚTIL",
+          "desc_html": "Buena capacidad de carga con respaldos abatibles <strong>60:40</strong>."
+        },
+        {
+          "icon": "trunk",
+          "accent": "amber",
+          "title": "MALETERO DE 340 L",
+          "desc_html": "Funcional en ciudad, pero <strong>más compacto</strong> que Creta (433 L) o Jolion."
+        }
+      ],
+      "cta": "VER PRECIO Y RIVALES ➔"
+    },
+    {
+      "slide_num": 10,
+      "dock_type": "price_warranty_rivals",
+      "badge": "10 DE 12 • PRECIO Y RIVALES",
+      "kicker": "POSICIONAMIENTO OFICIAL • VERSIÓN ÚNICA 1.5L CVT",
+      "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
+      "title_accent_bar": true,
+      "image_path": "assets/avila_sunset_clean.jpg",
+      "full_bleed": "cover",
+      "bg_opacity": 0.9,
+      "price_box": {
+        "tag": "PRECIO TODO INCLUIDO VE",
+        "price": "US$ 29.523,61",
+        "note_html": "Incluye <strong>IVA, placa, registro y traslado</strong>.<br>Base referencial sin impuestos: US$ 24.590."
+      },
+      "warranty_box": {
+        "tag": "GARANTÍA OFICIAL",
+        "line1": "5 AÑOS O",
+        "line2": "150.000 KM",
+        "sub_html": "Una de las garantías más extensas del mercado en red <strong>Chery VE</strong>."
+      },
+      "hero_cutout": "assets/tiggo4_red_studio_cutout.png",
+      "hero_label": "CHERY TIGGO 4 PRO MAX",
+      "auto_cutout": "none",
+      "rivals": [
+        {
+          "brand": "GWM",
+          "name": "HAVAL JOLION",
+          "image": "../../../../assets_rivales/gwm_haval_jolion_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "HYUNDAI",
+          "name": "CRETA GLS",
+          "image": "../../../../assets_rivales/hyundai_creta_34.png",
+          "auto_cutout": "none"
+        },
+        {
+          "brand": "CHANGAN",
+          "name": "CS35 PLUS",
+          "image": "../../../../assets_rivales/changan_cs35_plus_34.png",
+          "auto_cutout": "none"
+        }
+      ],
+      "cta": "VER BALANCE OBJETIVO ➔"
+    },
+    {
+      "slide_num": 11,
+      "dock_type": "verdict_clean",
+      "badge": "11 DE 12 • BALANCE OBJETIVO",
+      "kicker": "LO QUE DEBES EVALUAR ANTES DE DECIDIR",
+      "title_html": "¿VALE LOS <span class=\"amber\">US$ 29.524</span>?",
+      "image_path": "assets/tiggo4_driveway.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 760,
+      "top_blend_h": 240,
+      "bot_blend_start": 930,
+      "col_left_data": {
+        "title": "LO MÁS DESTACADO",
+        "items": [
+          "<strong>Precio todo incluido bajo US$ 30.000</strong> muy difícil de igualar.",
+          "<strong>6 airbags, ESP, 4 discos + EPB AutoHold</strong> y doble pantalla 10,25\".",
+          "Garantía sobresaliente de <strong>5 años o 150.000 km</strong> en Venezuela.",
+          "<strong>Tanque de 51 litros</strong> y neumáticos 215/60 R17 de perfil cómodo."
+        ]
+      },
+      "col_right_data": {
+        "title": "PUNTOS A EVALUAR",
+        "items": [
+          "Motor <strong>1.5L aspirado (114 HP)</strong> con desempeño modesto en pendientes.",
+          "Maletero de <strong>340 litros</strong>, más justo que Creta (433 L) o Jolion (430 L).",
+          "Sin cámara 360°, asientos manuales y <strong>repuesto temporal tipo T</strong>.",
+          "Sin asistencias avanzadas ADAS ni versión turbo en esta gama."
+        ]
+      },
+      "cta": "OPINA EN EL CIERRE ➔"
+    },
+    {
+      "slide_num": 12,
+      "dock_type": "cta_closing",
+      "badge": "12 DE 12 • DEBATE ABIERTO",
+      "kicker": "TU OPINIÓN CONSTRUYE LA COMUNIDAD @CHARUAUTOPICS",
+      "title_html": "CHERY <span class=\"cyan\">TIGGO 4 PRO MAX</span>",
+      "image_path": "assets/tiggo4_mountain_right.jpg",
+      "full_bleed": true,
+      "paste_y": 195,
+      "paste_h": 790,
+      "top_blend_h": 250,
+      "bot_blend_start": 960,
+      "mega_question_html": "¿EQUIPO O <span class=\"amber\">POTENCIA?</span>",
+      "prompt_html": "Entrega <strong>6 airbags, 4 discos con EPB, doble pantalla de 10,25\" y 5 años de garantía</strong> por <strong>US$ 29.523 todo incluido</strong>. ¿La comprarías o pagarías más por una SUV turbo?",
+      "cta": "DEJA TU RESPUESTA ABAJO 👇"
+    }
+  ]
+}
