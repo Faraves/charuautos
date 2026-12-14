@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #050507; color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.toolbar {
+  position: sticky; top: 0; z-index: 999;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 28px; background: #0B0B0D; border-bottom: 2px solid #D90429;
+}
+.toolbar h2 { font-family: 'Anton', sans-serif; letter-spacing: 1.5px; font-size: 22px; }
+.toolbar button {
+  background: #D90429; color: #fff; border: none; padding: 10px 20px;
+  font-family: 'Montserrat', sans-serif; font-weight: 800; font-style: italic;
+  cursor: pointer; clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+}
+.deck {
+  display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 32px 0;
+}
+
+/* FULL-BLEED 1080x1350 POSTER CANVAS — ZERO DASHBOARD CARDS */
+.poster {
+  width: 1080px; height: 1350px; position: relative; overflow: hidden;
+  background: #0B0B0D; flex-shrink: 0;
+}
+.poster.light-concrete {
+  background: linear-gradient(180deg, #252830 0%, #17191F 52%, #0B0B0D 100%);
+}
+
+/* LAYER 0-10: SCENE, SKYLINE, FLAGS, WET ASPHALT FLOOR */
+.bg-scene {
+  position: absolute; inset: 0; z-index: 2;
+  background:
+    radial-gradient(ellipse at 50% 24%, rgba(217,4,41,0.22) 0%, transparent 58%),
+    radial-gradient(ellipse at 85% 15%, rgba(255,90,0,0.16) 0%, transparent 45%),
+    linear-gradient(180deg, #16181F 0%, #0E1015 58%, #07080A 100%);
+}
+.wet-floor {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 420px; z-index: 5;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06) 0%, rgba(11,11,13,0.92) 42%, #060608 100%);
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.flag-glow {
+  position: absolute; top: 68px; right: 0; width: 420px; height: 260px; z-index: 8;
+  opacity: 0.32; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,204,0,0.55) 0%, rgba(0,56,168,0.55) 48%, rgba(217,4,41,0.7) 100%);
+  mask-image: radial-gradient(ellipse at 75% 30%, black 20%, transparent 72%);
+  -webkit-mask-image: radial-gradient(ellipse at 75% 30%, black 20%, transparent 72%);
+}
+
+/* LAYER 20: GIANT BACKGROUND TYPOGRAPHY */
+.giant-bg-type {
+  position: absolute; left: 0; right: 0; top: 245px; z-index: 20;
+  text-align: center; pointer-events: none; line-height: 0.86;
+}
+.giant-word {
+  font-family: 'Anton', sans-serif; font-style: italic;
+  font-size: 215px; letter-spacing: 6px; color: rgba(255,255,255,0.10);
+  text-transform: uppercase; display: block;
+}
+.giant-word.red {
+  font-size: 165px; color: rgba(217,4,41,0.34); margin-top: -18px;
+}
+
+/* LAYER 30: CAR CUTOUT HERO + CONTACT SHADOW + FLOOR REFLECTION */
+.car-stage {
+  position: absolute; left: 0; right: 0; z-index: 30;
+  display: flex; flex-direction: column; align-items: center; pointer-events: none;
+}
+.car-cutout {
+  object-fit: contain;
+  filter: drop-shadow(0 28px 26px rgba(0,0,0,0.92)) contrast(1.04) saturate(1.06);
+}
+.car-reflection {
+  object-fit: contain; transform: scaleY(-1); opacity: 0.16;
+  margin-top: -28px; filter: blur(4px);
+  mask-image: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, transparent 55%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, transparent 55%);
+}
+
+/* LAYER 40: DIAGONAL RACING PANELS, RIBBONS & SLANTED SPECS (NO BORDER-RADIUS DASHBOARD CARDS) */
+.layer-40 { position: relative; z-index: 40; width: 100%; height: 100%; }
+
+.headline-zone { position: absolute; left: 46px; right: 46px; top: 108px; z-index: 42; }
+.kicker-ribbon {
+  display: inline-block; background: #FF5A00; color: #FFFFFF;
+  font-weight: 900; font-style: italic; font-size: 16px; letter-spacing: 1.8px;
+  padding: 5px 22px; text-transform: uppercase;
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 0 100%);
+  margin-bottom: 10px;
+}
+.poster-h1 {
+  font-family: 'Anton', sans-serif; font-style: italic;
+  font-size: 86px; line-height: 0.96; letter-spacing: 1px;
+  text-transform: uppercase; color: #FFFFFF;
+  text-shadow: 0 6px 24px rgba(0,0,0,0.75);
+}
+.poster-h1 .red { color: #D90429; }
+.poster-h1 .ora { color: #FF5A00; }
+.poster-hook {
+  font-family: 'Montserrat', sans-serif; font-weight: 900; font-style: italic;
+  font-size: 26px; color: #E5E7EB; margin-top: 8px; letter-spacing: 0.3px;
+}
+
+/* DIAGONAL BOTTOM BANNERS */
+.ribbon-row {
+  position: absolute; left: 42px; right: 42px; bottom: 112px; z-index: 45;
+  display: flex; gap: 16px;
+}
+.ribbon-dark {
+  flex: 1; background: rgba(17,18,22,0.92);
+  border-left: 7px solid #C7CCD1; padding: 16px 24px;
+  clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%);
+}
+.ribbon-red {
+  flex: 1.35; background: #D90429; color: #FFFFFF; padding: 16px 26px;
+  clip-path: polygon(4% 0, 100% 0, 100% 100%, 0 100%);
+}
+.ribbon-ora {
+  background: #FF5A00; color: #FFFFFF; padding: 14px 26px;
+  clip-path: polygon(2% 0, 100% 0, 98% 100%, 0 100%);
+}
+.rb-k { font-size: 14px; font-weight: 800; letter-spacing: 1.4px; color: #C7CCD1; text-transform: uppercase; }
+.ribbon-red .rb-k { color: #FFE4E6; }
+.rb-v { font-family: 'Bebas Neue', sans-serif; font-size: 52px; line-height: 1; letter-spacing: 1px; }
+
+/* SLANTED 2x4 SPEC GRID WITH RED SLASH */
+.spec-grid-v3 {
+  position: absolute; left: 46px; right: 46px; top: 278px; z-index: 44;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px;
+}
+.spec-row {
+  display: flex; align-items: center; gap: 14px;
+  border-bottom: 2px solid rgba(255,255,255,0.14); padding-bottom: 10px;
+}
+.slash-bar {
+  width: 8px; height: 52px; background: #D90429; transform: skewX(-14deg); flex-shrink: 0;
+}
+.spec-lbl { font-size: 14px; font-weight: 800; letter-spacing: 1.2px; color: #9CA3AF; text-transform: uppercase; }
+.spec-num { font-family: 'Bebas Neue', sans-serif; font-size: 42px; line-height: 0.98; color: #FFFFFF; }
+.spec-num span { font-size: 19px; color: #FF5A00; font-family: 'Montserrat', sans-serif; font-weight: 800; }
+
+/* LAYER 50: FIXED HEADER & STADIUM FOOTER */
+.poster-header {
+  position: absolute; top: 0; left: 0; right: 0; height: 84px; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 46px;
+  background: linear-gradient(180deg, rgba(11,11,13,0.92) 0%, transparent 100%);
+}
+.hdr-brand { font-size: 19px; font-weight: 900; letter-spacing: 1.4px; }
+.hdr-brand .ora { color: #FF5A00; }
+.hdr-brand .sep { color: #6B7280; margin: 0 8px; }
+.hdr-badge {
+  background: #D90429; color: #FFFFFF;
+  font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px;
+  padding: 4px 22px; transform: skewX(-12deg);
+}
+.hdr-badge span { display: inline-block; transform: skewX(12deg); }
+
+.poster-footer {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 50;
+  padding: 0 46px 18px 46px;
+}
+.stadium-sil { width: 100%; height: 28px; display: block; opacity: 0.65; }
+.ftr-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 8px; border-top: 2px solid #D90429;
+}
+.pg-dots { display: flex; gap: 8px; align-items: center; }
+.pg-dot { width: 9px; height: 9px; background: #4B5563; transform: skewX(-14deg); }
+.pg-dot.on { width: 28px; background: #FF5A00; }
+.ftr-src { font-size: 14px; font-weight: 700; color: #C7CCD1; letter-spacing: 0.5px; }

@@ -13,19 +13,12 @@
       "badge": "01 DE 12 • B-SUV COMPACTA",
       "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL CHERY VENEZUELA",
       "title_html": "CHERY <span class=\"cyan\">TIGGO 4</span> <span class=\"amber\">PRO MAX</span>",
-      "image_path": "assets/tiggo4_hero_coast.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s01.jpg",
+      "full_bleed": "cover",
       "paste_y": 215,
       "paste_h": 790,
       "top_blend_h": 250,
       "bot_blend_start": 940,
-      "overlap_text": {
-        "text": "TIGGO 4",
-        "font_size": 215,
-        "y": 465,
-        "grad_color": "#00F2FE",
-        "mask_path": "M 185,815 L 250,515 L 420,440 L 685,440 L 825,515 L 885,815 Z"
-      },
       "floating_pill": {
         "icon": "shield",
         "title": "5 AÑOS O 150.000 KM",
@@ -46,7 +39,14 @@
       },
       "strip_left": "<strong>VERSIÓN ÚNICA:</strong> 1.5L Automática CVT • 114 HP • 143 Nm",
       "strip_right": "<strong>215/60 R17 • AUTO HOLD</strong> • 6 AIRBAGS",
-      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+      "cta": "DESLIZA LA FICHA COMPLETA ➔",
+      "bg_opacity": 0.96,
+      "overlap_text": {
+        "text": "TIGGO 4",
+        "font_size": 215,
+        "y": 465,
+        "grad_color": "#00F2FE"
+      }
     },
     {
       "slide_num": 2,
@@ -55,13 +55,16 @@
       "kicker": "REDISEÑO PRO MAX 2026 • EQUIPAMIENTO LÍDER BAJO US$ 30K",
       "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">TIGGO 4</span>",
       "title_accent_bar": true,
-      "image_path": "assets/tiggo4_coast_left.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s02.jpg",
+      "full_bleed": "cover",
       "paste_y": 668,
       "paste_h": 608,
       "top_blend_h": 240,
       "bot_blend_start": 1200,
-      "crop_centering": [0.5, 0.58],
+      "crop_centering": [
+        0.5,
+        0.58
+      ],
       "grid_top": 248,
       "specs": [
         {
@@ -125,7 +128,8 @@
           "sub": "ESP + TCS + HAC de serie"
         }
       ],
-      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 3,
@@ -134,9 +138,9 @@
       "kicker": "CARROCERÍA PRÁCTICA • 4,32 M DE LARGO Y 1,83 M DE ANCHO",
       "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/caracas_night.jpg",
+      "image_path": "assets/ve_v2_s03.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.94,
+      "bg_opacity": 0.96,
       "dimensions": {
         "layout_mode": "hero_single",
         "hero_image": "assets/tiggo4_side_studio_cutout.png",
@@ -180,8 +184,8 @@
       "badge": "04 DE 12 • TREN MOTRIZ",
       "kicker": "MECÁNICA ATMOSFÉRICA SENCILLA • ENFOQUE URBANO",
       "title_html": "MOTOR <span class=\"cyan\">1.5L</span> Y TANQUE DE <span class=\"amber\">51 LITROS</span>",
-      "image_path": "assets/tiggo4_viaduct_right.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s04.jpg",
+      "full_bleed": "cover",
       "paste_y": 215,
       "paste_h": 740,
       "top_blend_h": 240,
@@ -212,7 +216,8 @@
           "desc_html": "Con 143 Nm no busca deportividad; exige anticipar rebases en subida."
         }
       ],
-      "cta": "VER CHASIS Y RODAJE ➔"
+      "cta": "VER CHASIS Y RODAJE ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 5,
@@ -229,25 +234,27 @@
           "target_x": 310,
           "target_y": 350,
           "ring_r": 50,
-          "label_x": 625,
-          "label_y": 225,
+          "label_x": 545,
+          "label_y": 235,
           "anchor_x": 625,
           "anchor_y": 265,
           "accent": "amber",
           "title": "NEUMÁTICOS 215/60 R17",
-          "sub": "Perfil alto ideal para asfalto irregular"
+          "sub": "Perfil alto ideal para asfalto irregular",
+          "no_line": true
         },
         {
           "target_x": 405,
           "target_y": 530,
           "ring_r": 36,
-          "label_x": 645,
-          "label_y": 380,
+          "label_x": 65,
+          "label_y": 485,
           "anchor_x": 645,
           "anchor_y": 410,
           "accent": "cyan",
           "title": "DISCOS EN LAS 4 RUEDAS",
-          "sub": "Freno eléctrico EPB + AutoHold"
+          "sub": "Freno eléctrico EPB + AutoHold",
+          "no_line": true
         }
       ],
       "cards": [
@@ -445,9 +452,9 @@
       "kicker": "POSICIONAMIENTO OFICIAL • VERSIÓN ÚNICA 1.5L CVT",
       "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/avila_sunset_clean.jpg",
+      "image_path": "assets/ve_v2_s10.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.9,
+      "bg_opacity": 0.96,
       "price_box": {
         "tag": "PRECIO TODO INCLUIDO VE",
         "price": "US$ 29.523,61",
@@ -459,7 +466,7 @@
         "line2": "150.000 KM",
         "sub_html": "Una de las garantías más extensas del mercado en red <strong>Chery VE</strong>."
       },
-      "hero_cutout": "assets/tiggo4_red_studio_cutout.png",
+      "hero_cutout": "assets/tiggo4_s10_silver_cutout.png",
       "hero_label": "CHERY TIGGO 4 PRO MAX",
       "auto_cutout": "none",
       "rivals": [

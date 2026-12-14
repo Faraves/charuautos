@@ -13,18 +13,17 @@
       "badge": "01 DE 12 • SUV 7 PUESTOS",
       "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL JETOUR VENEZUELA",
       "title_html": "JETOUR <span class=\"amber\">X70 FL</span> <span class=\"cyan\">7 PUESTOS</span>",
-      "image_path": "assets/official_x70fl/ian_png_01.png",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s01.jpg",
+      "full_bleed": "cover",
       "paste_y": 215,
       "paste_h": 790,
       "top_blend_h": 250,
       "bot_blend_start": 940,
       "overlap_text": {
         "text": "X70 FL",
-        "font_size": 210,
+        "font_size": 215,
         "y": 465,
-        "grad_color": "#FF9E2C",
-        "mask_path": "M 175,815 L 250,520 L 420,445 L 685,445 L 830,520 L 900,815 Z"
+        "grad_color": "#FF9E2C"
       },
       "floating_pill": {
         "icon": "shield",
@@ -46,7 +45,8 @@
       },
       "strip_left": "<strong>3 FILAS REALES:</strong> 4,74 m de largo • 2.745 mm entre ejes",
       "strip_right": "<strong>1.5T 91 OCT.</strong> • 7 PLAZAS",
-      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+      "cta": "DESLIZA LA FICHA COMPLETA ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 2,
@@ -55,8 +55,8 @@
       "kicker": "7 PASAJEROS CON MOTOR 1.5L TURBO Y SUSPENSIÓN MULTI-LINK",
       "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">X70 FL</span>",
       "title_accent_bar": true,
-      "image_path": "assets/x70fl_slide02_official_bg.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s02.jpg",
+      "full_bleed": "cover",
       "paste_y": 635,
       "paste_h": 640,
       "top_blend_h": 240,
@@ -128,7 +128,8 @@
           "sub": "Con ADAS y cámara 360°"
         }
       ],
-      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 3,
@@ -137,9 +138,9 @@
       "kicker": "4,74 METROS DE LARGO • 3 FILAS PARA TODA LA FAMILIA",
       "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/caracas_night.jpg",
+      "image_path": "assets/ve_v2_s03.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.94,
+      "bg_opacity": 0.96,
       "dimensions": {
         "layout_mode": "hero_single",
         "hero_image": "assets/x70fl_dim_rembg.png",
@@ -184,8 +185,8 @@
       "badge": "04 DE 12 • TREN MOTRIZ",
       "kicker": "MECÁNICA TURBO PROBADA PARA COMBUSTIBLE LOCAL",
       "title_html": "MOTOR <span class=\"cyan\">1.5T</span> Y CAJA <span class=\"amber\">6DCT</span>",
-      "image_path": "assets/official_x70fl/vzla_int_3.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s04.jpg",
+      "full_bleed": "cover",
       "paste_y": 215,
       "paste_h": 740,
       "top_blend_h": 240,
@@ -216,7 +217,8 @@
           "desc_html": "Con 7 ocupantes y equipaje, sus 147 HP ofrecen <strong>ritmo tranquilo</strong> en subida."
         }
       ],
-      "cta": "VER CHASIS Y RODAJE ➔"
+      "cta": "VER CHASIS Y RODAJE ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 5,
@@ -232,28 +234,24 @@
       "bot_blend_start": 900,
       "callouts": [
         {
-          "target_x": 415,
-          "target_y": 385,
-          "ring_r": 52,
-          "label_x": 540,
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 545,
           "label_y": 235,
-          "anchor_x": 540,
-          "anchor_y": 280,
           "accent": "amber",
           "title": "RINES 20\" PERFIL 45",
           "sub": "Gran presencia • Atención en baches"
         },
         {
-          "target_x": 515,
-          "target_y": 535,
-          "ring_r": 38,
-          "label_x": 540,
-          "label_y": 385,
-          "anchor_x": 540,
-          "anchor_y": 430,
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 65,
+          "label_y": 485,
           "accent": "cyan",
           "title": "4 DISCOS + MULTI-LINK",
-          "sub": "Independiente atrás + EPB AutoHold"
+          "sub": "Independiente atrás • EPB + AutoHold"
         }
       ],
       "cards": [
@@ -451,9 +449,9 @@
       "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
       "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/avila_sunset_clean.jpg",
+      "image_path": "assets/ve_v2_s10.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.9,
+      "bg_opacity": 0.96,
       "price_box": {
         "tag": "PRECIO REF. VENEZUELA",
         "price": "US$ 33.356",
@@ -465,7 +463,7 @@
         "line2": "150.000 KM",
         "sub_html": "Respaldo directo en red oficial <strong>Jetour Venezuela</strong>."
       },
-      "hero_cutout": "assets/x70fl_hero_rembg.png",
+      "hero_cutout": "assets/hero_v2_patched.png",
       "hero_label": "JETOUR X70 FL 1.5T",
       "auto_cutout": "none",
       "rivals": [

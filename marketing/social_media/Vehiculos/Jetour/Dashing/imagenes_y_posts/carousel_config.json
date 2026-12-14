@@ -13,18 +13,17 @@
       "badge": "01 DE 12 • C-SUV COMPACTA",
       "kicker": "ANÁLISIS TÉCNICO • FICHA OFICIAL JETOUR VENEZUELA",
       "title_html": "JETOUR <span class=\"cyan\">DASHING</span> <span class=\"amber\">1.5T</span>",
-      "image_path": "assets/dashing_cover_ccs.jpg",
-      "full_bleed": true,
-      "paste_y": 215,
-      "paste_h": 790,
+      "image_path": "assets/v25_4k_s01.jpg",
+      "full_bleed": "cover",
+      "paste_y": 0,
+      "paste_h": 1030,
       "top_blend_h": 250,
       "bot_blend_start": 940,
       "overlap_text": {
         "text": "DASHING",
-        "font_size": 210,
+        "font_size": 215,
         "y": 465,
-        "grad_color": "#00F2FE",
-        "mask_path": "M 175,815 L 250,520 L 420,445 L 685,445 L 830,520 L 900,815 Z"
+        "grad_color": "#00F2FE"
       },
       "floating_pill": {
         "icon": "shield",
@@ -46,7 +45,12 @@
       },
       "strip_left": "<strong>CLAVE VE:</strong> Inyección Multipunto MPFI apta para 91 octanos",
       "strip_right": "<strong>156 HP • 230 NM</strong> • 6DCT",
-      "cta": "DESLIZA LA FICHA COMPLETA ➔"
+      "cta": "DESLIZA LA FICHA COMPLETA ➔",
+      "crop_centering": [
+        0.5,
+        0.85
+      ],
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 2,
@@ -55,8 +59,8 @@
       "kicker": "TURBO MPFI PARA 91 OCTANOS • SUSPENSIÓN MULTI-LINK",
       "title_html": "DATOS <span class=\"cyan\">CLAVE</span> DE LA <span class=\"amber\">DASHING</span>",
       "title_accent_bar": true,
-      "image_path": "assets/gal_03.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s02.jpg",
+      "full_bleed": "cover",
       "paste_y": 668,
       "paste_h": 608,
       "top_blend_h": 240,
@@ -128,7 +132,8 @@
           "sub": "Verificar lote oficial VE"
         }
       ],
-      "cta": "VER DIMENSIONES Y CAPACIDADES ➔"
+      "cta": "VER DIMENSIONES Y CAPACIDADES ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 3,
@@ -137,9 +142,9 @@
       "kicker": "CARROCERÍA ANCHA DE 1,90 M • PRESENCIA DE SEGMENTO SUPERIOR",
       "title_html": "DIMENSIONES Y <span class=\"amber\">CAPACIDADES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/caracas_night.jpg",
+      "image_path": "assets/ve_v2_s03.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.94,
+      "bg_opacity": 0.96,
       "dimensions": {
         "layout_mode": "hero_single",
         "hero_image": "assets/dashing_dim_rembg.png",
@@ -184,8 +189,8 @@
       "badge": "04 DE 12 • TREN MOTRIZ",
       "kicker": "LA GRAN VENTAJA BAJO EL CAPÓ EN VENEZUELA",
       "title_html": "TURBO <span class=\"cyan\">MPFI</span> PARA <span class=\"amber\">91 OCTANOS</span>",
-      "image_path": "assets/gal_02.jpg",
-      "full_bleed": true,
+      "image_path": "assets/v25_4k_s04.jpg",
+      "full_bleed": "cover",
       "paste_y": 215,
       "paste_h": 740,
       "top_blend_h": 240,
@@ -216,7 +221,8 @@
           "desc_html": "Confirmar en concesionario si la unidad es <strong>1.5T (156 HP) o 1.6T (197 HP)</strong>."
         }
       ],
-      "cta": "VER CHASIS Y RODAJE ➔"
+      "cta": "VER CHASIS Y RODAJE ➔",
+      "bg_opacity": 0.96
     },
     {
       "slide_num": 5,
@@ -232,28 +238,24 @@
       "bot_blend_start": 900,
       "callouts": [
         {
-          "target_x": 380,
-          "target_y": 380,
-          "ring_r": 52,
-          "label_x": 540,
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 545,
           "label_y": 235,
-          "anchor_x": 540,
-          "anchor_y": 280,
           "accent": "amber",
           "title": "RINES 19\" BITONO",
-          "sub": "Perfil deportivo • Cuidado en baches"
+          "sub": "Diseño deportivo • Gran presencia urbana"
         },
         {
-          "target_x": 495,
-          "target_y": 545,
-          "ring_r": 38,
-          "label_x": 540,
-          "label_y": 385,
-          "anchor_x": 540,
-          "anchor_y": 430,
+          "no_line": true,
+          "target_x": 0,
+          "target_y": 0,
+          "label_x": 65,
+          "label_y": 485,
           "accent": "cyan",
           "title": "4 DISCOS + MULTI-LINK",
-          "sub": "Freno eléctrico EPB + AutoHold"
+          "sub": "Suspensión trasera independiente • EPB + AutoHold"
         }
       ],
       "cards": [
@@ -451,9 +453,9 @@
       "kicker": "POSICIONAMIENTO OFICIAL EN EL MERCADO VENEZOLANO",
       "title_html": "PRECIO, <span class=\"cyan\">GARANTÍA</span> Y <span class=\"amber\">RIVALES</span>",
       "title_accent_bar": true,
-      "image_path": "assets/avila_sunset_clean.jpg",
+      "image_path": "assets/ve_v2_s10.jpg",
       "full_bleed": "cover",
-      "bg_opacity": 0.9,
+      "bg_opacity": 0.96,
       "price_box": {
         "tag": "PRECIO BASE REF. VE",
         "price": "US$ 27.483",
@@ -465,7 +467,7 @@
         "line2": "150.000 KM",
         "sub_html": "Respaldo directo en red oficial <strong>Jetour Venezuela</strong>."
       },
-      "hero_cutout": "assets/dashing_hero_rembg.png",
+      "hero_cutout": "assets/hero_v2_patched.png",
       "hero_label": "JETOUR DASHING 1.5T",
       "auto_cutout": "none",
       "rivals": [

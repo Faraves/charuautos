@@ -74,10 +74,19 @@ Sigue exactamente estos 7 pasos en orden:
    python3 ".agents/skills/charu-social-carousel-magazine/scripts/render_magazine_carousel.py" "<ruta>/carousel_config.json" --strict --only 3,5,10
    ```
 5. **Auditar visualmente TODOS los PNGs críticos** en `slides_png/` usando `view_file` (`01` portada nivelada, `03` recorte sin caja, `05` macro de rueda con puntos de callout exactos sobre neumático y disco, `10` protagonista recortado + 3 rivales, y `11` balance). Corregir con `--only` si algo falla.
-6. **Crear los 2 archivos de texto obligatorios (español neutro):**
-   - `imagenes_y_posts/IDEAS_CAPTIONS_INSTAGRAM.txt` (múltiples variaciones: gancho de curiosidad, comparativo, bolsillo/mantenimiento y pregunta de debate).
-   - `imagenes_y_posts/slides_png/CAPTION_PROPUESTO.txt` (caption corto, directo, sin repetir toda la ficha, listo para publicar).
+6. **Crear los archivos de texto SEO obligatorios (Estándar Canónico `@charuautopics`):**
+   - `imagenes_y_posts/IDEAS_CAPTIONS_INSTAGRAM.txt` (variaciones de apoyo).
+   - `imagenes_y_posts/slides_png/CAPTION_PROPUESTO.txt` (**Estándar SEO Instagram obligatorio**):
+     - **Tono:** dinámico, juvenil, cercano, con autoridad técnica (expresiones venezolanas moderadas como *"ese pana"*, *"al detalle"*, *"sin ruido"*, *"brutal"*). **PROHIBIDO captar leads** (cero DM, WhatsApp, formularios o datos de contacto).
+     - **Gancho:** primera línea fuerte antes del *"ver más"* con pregunta o contraste + `marca + modelo + versión + "Venezuela"` + 1–2 emojis.
+     - **Cuerpo:** máx. 3 párrafos cortos + lista escaneable con emojis de **4 a 6 datos interpretados** en valor real (ciudad, carretera, seguridad, espacio, mantenimiento, rendimiento).
+     - **Precio y descargo:** si aplica, indicar precio y añadir siempre: `*Precio de referencia sujeto a disponibilidad, tasa y condiciones vigentes. Consulta directo con @[cuenta_concesionario] y @[cuenta_marca].`
+     - **CTA (sin leads):** pedir guardar para comparar, compartir con alguien buscando carro y seguir a `@charuautopics`.
+     - **SEO y longitud:** ~800–1.400 caracteres; **solo 4 a 6 hashtags** (1–2 marca/modelo, 1–2 locales `#CarrosEnVenezuela`/`#Venezuela`, 1 nicho y `#CharuaAutopics`).
+   - `imagenes_y_posts/slides_png/ALT_TEXT_SEO.txt` (**Alt Text SEO obligatorio**): máx. **125–150 caracteres**, descriptivo, sin hashtags ni emojis (vehículo, versión, ángulo y datos clave como precio/ficha).
+   - En la respuesta final entregar siempre en este orden: **1. 📝 CAPTION LISTO PARA COPIAR**, **2. 🔎 TEXTO ALTERNATIVO (ALT TEXT SEO)** y **3. 💡 NOTA BREVE DE PUBLICACIÓN** (placeholders o datos a validar).
 7. **Sincronizar con Google Drive y limpiar carpeta antigua (si existe):**
+   - Subir todos los PNGs de `slides_png/` + `CAPTION_PROPUESTO.txt` + `ALT_TEXT_SEO.txt` a `<Marca Modelo> (slides_png)` dentro de `FOLDER_ID = 1Nr2KyuZuuonz1Ke2OKsGMx3SmJHwAp1r`.
    - Carpeta raíz de carruseles en Drive: `FOLDER_ID = 1Nr2KyuZuuonz1Ke2OKsGMx3SmJHwAp1r`.
    - Listar carpetas existentes: `gdrive readonly ls 1Nr2KyuZuuonz1Ke2OKsGMx3SmJHwAp1r`.
    - Si existe una carpeta antigua del mismo vehículo en formato anterior, **moverla a la papelera**: `gdrive mutate trash <OLD_FOLDER_ID>`.

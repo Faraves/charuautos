@@ -1,0 +1,74 @@
+{
+  "handle": "@charuautopics",
+  "header_label": "ANÁLISIS INDEPENDIENTE",
+  "country": "VENEZUELA",
+  "origin_badge": "CHINA / GWM",
+  "flag_primary": "CN",
+  "flag_secondary": "VE",
+  "vehicle": {
+    "brand": "HAVAL",
+    "model": "JOLION",
+    "engine_badge": "1.5T",
+    "segment": "SUV URBANO",
+    "body_color_premium": "Plata metálica #C8CFD8",
+    "body_color_classic": "Blanco perla #F2F4F7",
+    "plate": "NONE_BLANK_BLACK",
+    "grille_logo": "HAVAL"
+  },
+  "mechanics": {
+    "engine": "GW4G15K 1.5L Turbo",
+    "chain": "Cadena metálica (sin correa)",
+    "power_hp": "141 HP @ 5.600–6.000 rpm",
+    "torque_nm": "210 Nm @ 2.000–4.500 rpm",
+    "transmission": "6MT Manual / 7DCT Doble Embrague",
+    "traction": "2WD Delantera",
+    "tank_l": "48 L",
+    "consumption": "12,6 km/L (6MT) / 12,9 km/L (7DCT)",
+    "brakes": "4 discos + EPB + AutoHold",
+    "weight": "1.255–1.345 kg"
+  },
+  "dimensions": {
+    "length_mm": "4.477 mm",
+    "wheelbase_mm": "2.700 mm",
+    "height_mm": "1.630 mm",
+    "width_mm": "1.841 mm",
+    "trunk_l": "430 L",
+    "seats": "5 pasajeros",
+    "clearance_mm": "163 mm",
+    "tire": "215/60 R17",
+    "rear_axle": "Barra de torsión"
+  },
+  "versions": [
+    {
+      "name": "CLASSIC 6MT",
+      "alias": "sincrónica/base",
+      "price_usd": "US$ 29.000",
+      "paint": "Blanco Classic #F2F4F7",
+      "features": ["2 airbags frontales", "Cámara reversa simple", "Halógena", "Tela", "Clúster 3.5\"", "Clima manual", "4 parlantes"]
+    },
+    {
+      "name": "CLASSIC 7DCT",
+      "alias": "intermedia",
+      "price_usd": "US$ 33.900",
+      "paint": "Blanco Classic #F2F4F7",
+      "features": ["2 airbags frontales", "Cámara reversa simple", "Halógena", "Tela", "Clúster 3.5\"", "Clima manual", "4 parlantes", "Caja DCT"]
+    },
+    {
+      "name": "PREMIUM 7DCT",
+      "alias": "tope",
+      "price_usd": "US$ 34.900",
+      "paint": "Plata Premium #C8CFD8",
+      "features": ["6 airbags (front+lat+cortina)", "Cámara 360° HD", "Full LED", "Cuero", "Asiento eléctrico", "Clúster 7\" LCD", "Clima bizona", "6 parlantes"]
+    }
+  ],
+  "price_entry": "US$ 29.000",
+  "price_gap": "+US$ 1.000",
+  "gap_summary": "+4 AIRBAGS, 360° HD, FULL LED",
+  "hook_question": "¿PAGARÍAS $1.000 MÁS POR 6 AIRBAGS Y 360°?",
+  "common_features": "ESC+TCS+RMI • HHC+HDC • TPMS • ISOFIX • Pantalla 10,25\" CarPlay/Android Auto • Llave inteligente",
+  "warranty": "6 AÑOS O 150.000 KM",
+  "rivals": ["Chery Tiggo 4 Pro Max", "Changan CS35 Plus", "Changan CS35 Max"],
+  "verdict_yes": ["6MT ($29K): menor desembolso, caja manual y tamaño C-SUV.", "Premium ($34.9K): prioridad familiar en 6 airbags, 360° HD y confort completo."],
+  "verdict_no": ["Busca 4×4 real o despeje off-road alto (es 2WD / 163 mm).", "Pagar $33.9K por solo 2 airbags (Classic DCT)."],
+  "before_sign": "Si vas por automática, los +$1.000 hacia Premium son la mejor inversión en seguridad del mazo."
+}

@@ -1765,6 +1765,7 @@ def main():
     common_css = get_common_css(font_css) + "\n" + cfg.get("extra_css", "")
     brand_html = build_brand_header(cfg, base_dir)
 
+    scale_factor = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 1
     browser = find_browser()
     if not browser:
         raise RuntimeError("No Chrome, Chromium or Edge found for headless rendering!")
@@ -1810,15 +1811,16 @@ def main():
             "--disable-dev-shm-usage",
             "--disable-gpu",
             "--hide-scrollbars",
-            "--force-device-scale-factor=1",
+            f"--force-device-scale-factor={scale_factor}",
             "--window-size=1080,1450",
             f"--screenshot={png_path}",
             f"file://{temp_html}" if temp_html.startswith("/") else f"file:///{temp_html.replace(os.sep, '/')}",
         ]
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         im = Image.open(png_path)
-        if im.size != (1080, 1350):
-            im = im.crop((0, 0, 1080, 1350))
+        target_sz = (1080 * scale_factor, 1350 * scale_factor)
+        if im.size != target_sz:
+            im = im.crop((0, 0, target_sz[0], target_sz[1]))
             im.save(png_path)
         os.remove(temp_html)
         rendered_files.append((idx, png_name))
